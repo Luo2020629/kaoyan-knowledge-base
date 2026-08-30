@@ -1,0 +1,50 @@
+# 本地数据（不入库）
+data/
+*.db
+*.db-journal
+
+# 原始大文件：体积 + 版权
+*.pdf
+*.rar
+*.zip
+*.mkv
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.ppt
+*.PPT
+*.pptx
+*.doc
+*.docx
+*.xlsx
+
+# OCR 中间产物
+ocr_*_p*.txt
+ocr_*_part*.txt
+
+# 缓存与日志
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.log
+
+# 本地配置与密钥（绝不入库）
+.env
+.env.*
+*.token
+config.local.*
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 备份与临时
+*.bak
+*_backup*
+temp/
+tmp/

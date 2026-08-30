@@ -1,0 +1,4857 @@
+{
+  "id": "23f3a1c6",
+  "kind": "course",
+  "name": "线性代数",
+  "path": "线性代数",
+  "structure": {
+    "source": "",
+    "chapter_no": ""
+  },
+  "outline": {
+    "in_syllabus": true,
+    "level": "",
+    "syllabus_source": ""
+  },
+  "exam": {
+    "frequency": 0,
+    "years": [],
+    "types": [],
+    "scores": [],
+    "notes": ""
+  },
+  "content": {
+    "concept": "",
+    "formulas": [],
+    "derivation": "",
+    "examples": []
+  },
+  "methods": [],
+  "personal": {
+    "mastery": 100,
+    "error_count": 0,
+    "error_types": {},
+    "notes": ""
+  },
+  "children": [
+    {
+      "id": "49af83d8",
+      "kind": "chapter",
+      "name": "第一章 行列式与Gauss消元法",
+      "path": "线性代数/第一章 行列式与Gauss消元法",
+      "structure": {
+        "source": "",
+        "chapter_no": ""
+      },
+      "outline": {
+        "in_syllabus": true,
+        "level": "",
+        "syllabus_source": ""
+      },
+      "exam": {
+        "frequency": 0,
+        "years": [],
+        "types": [],
+        "scores": [],
+        "notes": ""
+      },
+      "content": {
+        "concept": "",
+        "formulas": [],
+        "derivation": "",
+        "examples": []
+      },
+      "methods": [],
+      "personal": {
+        "mastery": 100,
+        "error_count": 0,
+        "error_types": {},
+        "notes": ""
+      },
+      "children": [
+        {
+          "id": "c33a47b6",
+          "kind": "topic",
+          "name": "n阶行列式的定义",
+          "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的定义",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "b0ec2af8",
+              "kind": "point",
+              "name": "排列与逆序数",
+              "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的定义/排列与逆序数",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "由自然数1,2,…,n组成的一个有序数组称为一个n阶排列。在一个排列中，若一对数的前后位置与大小顺序相反，即前面的数大于后面的数，则称它们构成一个逆序。排列中逆序的总数称为该排列的逆序数。逆序数为奇数的排列称为奇排列，为偶数的排列称为偶排列。**逆序数的计算是考试重点**，通常通过依次统计每个数前面比它大的数的个数来求和。",
+                "formulas": [
+                  "τ(j1 j2 … jn) = 逆序总数",
+                  "自然排列 (1 2 … n) 的逆序数为 0"
+                ],
+                "derivation": "",
+                "examples": [
+                  "计算排列 (4 2 1 5 3) 的逆序数：4前面无大数，2前面有4（1个），1前面有4,2（2个），5前面无大数，3前面有4,5（2个），总逆序数=1+2+2=5，为奇排列。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "1b4cc5a0",
+              "kind": "point",
+              "name": "n阶行列式的完全展开式",
+              "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的定义/n阶行列式的完全展开式",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "n阶行列式是由n²个数排成n行n列，加上符号“| |”构成，其值为所有取自不同行不同列的n个元素乘积的代数和，每一项的符号由列标排列的逆序数决定。**完全展开式共有n!项，其中正负各半**。展开式可表示为对所有列标排列求和，符号为(-1)的逆序数次方。",
+                "formulas": [
+                  "det(A) = Σ_{j1 j2 … jn} (-1)^τ(j1 j2 … jn) a1j1 a2j2 … anjn",
+                  "一阶行列式 |a11| = a11",
+                  "det(A) = Σ (-1)^t a_{1j1} a_{2j2} ... a_{njn}，t为排列(j1,j2,...,jn)的逆序数"
+                ],
+                "derivation": "",
+                "examples": [
+                  "三阶行列式展开：|a11 a12 a13; a21 a22 a23; a31 a32 a33| = a11a22a33 + a12a23a31 + a13a21a32 - a13a22a31 - a12a21a33 - a11a23a32",
+                  "计算三阶行列式 |1 2 3; 4 5 6; 7 8 9|，按定义展开，注意符号，结果为0。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "46d93890",
+              "kind": "point",
+              "name": "行列式的定义与展开",
+              "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的定义/行列式的定义与展开",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "行列式是由数据排列成的方阵按规则计算得到的一个数（或多项式），与矩阵（数表）不同。n阶行列式可通过**拉普拉斯展开**（按行或列展开）化为n-1阶行列式的和，也可定义为**不同行不同列元素乘积的代数和**，每项符号由排列的逆序数奇偶性决定。二阶行列式等于两向量叉积的数值（忽略单位向量），三阶行列式可用对角线法（或圆柱体顶视图法）记忆。n阶行列式展开有n!项，每项为n个不同行不同列元素的乘积，符号由逆序数决定。",
+                "formulas": [
+                  "一阶行列式：|a₁| = a₁",
+                  "二阶行列式：|a₁ a₂; b₁ b₂| = a₁b₂ - a₂b₁",
+                  "三阶行列式（拉普拉斯展开）：|a₁ a₂ a₃; b₁ b₂ b₃; c₁ c₂ c₃| = a₁|b₂ b₃; c₂ c₃| - a₂|b₁ b₃; c₁ c₃| + a₃|b₁ b₂; c₁ c₂|",
+                  "n阶行列式：det(A) = Σ_{j₁j₂...jₙ} (-1)^t a_{1j₁}a_{2j₂}...a_{njₙ}，其中t为排列的逆序数"
+                ],
+                "derivation": "",
+                "examples": [
+                  "计算三阶行列式 |1 2 3; 4 5 6; 7 8 9|。解：按第一行展开：1×|5 6; 8 9| - 2×|4 6; 7 9| + 3×|4 5; 7 8| = 1×(45-48) - 2×(36-42) + 3×(32-35) = -3 + 12 - 9 = 0。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "d2a7369f",
+          "kind": "topic",
+          "name": "n阶行列式的性质",
+          "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的性质",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "a9b1f1e4",
+              "kind": "point",
+              "name": "行列式的性质（转置、换行、公因子等）",
+              "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的性质/行列式的性质（转置、换行、公因子等）",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 4,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "填空",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 4
+                }
+              },
+              "content": {
+                "concept": "行列式的各性质均有几何对应：**换行（列）变号**对应向量顺序交换导致定向反转；**某行（列）乘以常数 k** 对应沿该方向拉伸 k 倍，体积缩放 k 倍；**行（列）倍加**（某行加上另一行的倍数）对应平行多面体沿另一方向剪切，**体积不变**；**某行全为零**则体积为零，行列式为零。这些几何直观有助于记忆和验证行列式性质。",
+                "formulas": [
+                  "det(..., k*a_i, ...) = k * det(..., a_i, ...)",
+                  "det(..., a_i + k*a_j, ...) = det(..., a_i, ...)",
+                  "det(..., a_i, ..., a_j, ...) = -det(..., a_j, ..., a_i, ...)",
+                  "det(A^T) = det(A)",
+                  "交换两行：det(A) = -det(B)",
+                  "某行公因子k：det(A) = k det(B)",
+                  "det(Aᵀ) = det(A)",
+                  "某行公因子k：det(A) = k·det(B)",
+                  "某行倍数加到另一行：det(A) = det(B)",
+                  "两行相同或成比例：det(A) = 0",
+                  "交换两行：det(B) = -det(A)",
+                  "某行乘k：det(B) = k det(A)",
+                  "ri + k rj：det不变",
+                  "|ka₁ ka₂; b₁ b₂| = k|a₁ a₂; b₁ b₂|",
+                  "|a₁ a₂; b₁ b₂| = -|b₁ b₂; a₁ a₂|（两行互换变号）",
+                  "|a₁ a₂; b₁+c₁ b₂+c₂| = |a₁ a₂; b₁ b₂| + |a₁ a₂; c₁ c₂|（行可加性）",
+                  "det(ka,b) = k det(a,b)",
+                  "det(a,a,c) = 0",
+                  "det(a,b,c) = -det(b,a,c)",
+                  "det(a,b,ka+c) = det(a,b,c)",
+                  "det(A) = det(Aᵀ)",
+                  "过两点(x1,y1),(x2,y2)的直线：|x y 1; x1 y1 1; x2 y2 1| = 0",
+                  "过三点(x1,y1,z1),(x2,y2,z2),(x3,y3,z3)的平面：|x y z 1; x1 y1 z1 1; x2 y2 z2 1; x3 y3 z3 1| = 0",
+                  "四面体体积 V = (1/6)|det(b-a, c-a, d-a)|"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二维向量 (1,0) 和 (0,1) 行列式为 1，若将第二行加上第一行的 2 倍得 (1,0) 和 (2,1)，行列式仍为 1，面积不变。",
+                  "计算行列式 |3 1 1 1; 1 3 1 1; 1 1 3 1; 1 1 1 3|：各行加到第一行提出公因子6，再化上三角得48。",
+                  "计算行列式 |1 2 3; 4 5 6; 7 8 9|。关键步骤：用第一行乘以-4加到第二行，乘以-7加到第三行，化为上三角，得值为0。",
+                  "利用性质将行列式化为上三角，再求值。",
+                  "利用性质计算行列式 |2 4; 3 6|。解：第一行有公因子2，第二行有公因子3，提出后得 2×3×|1 2; 1 2| = 6×0 = 0（因两行成比例，行列式为0）。",
+                  "已知三点A(a1,a2,a3),B(b1,b2,b3),C(c1,c2,c3)，求平面方程，可用行列式表示。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "a6fe3f0d",
+              "kind": "point",
+              "name": "行列式的展开定理（按行或列展开）",
+              "path": "线性代数/第一章 行列式与Gauss消元法/n阶行列式的性质/行列式的展开定理（按行或列展开）",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算",
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 3
+                }
+              },
+              "content": {
+                "concept": "余子式M_ij是划去元素a_ij所在行和列后剩下的n-1阶行列式，代数余子式A_ij = (-1)^(i+j) M_ij。**展开定理：行列式等于任一行（列）元素与其代数余子式乘积之和**。该定理用于降阶计算，尤其结合零元素多的行或列。**异乘变零定理：某行元素与另一行对应代数余子式乘积之和为0**。",
+                "formulas": [
+                  "D = Σ_{j=1}^n a_ij A_ij (按第i行展开)",
+                  "D = Σ_{i=1}^n a_ij A_ij (按第j列展开)",
+                  "Σ_{k=1}^n a_ik A_sk = 0 (i≠s)",
+                  "det(A) = Σ_{j=1}^n a_{ij} A_{ij}（按第i行展开）",
+                  "det(A) = Σ_{i=1}^n a_{ij} A_{ij}（按第j列展开）"
+                ],
+                "derivation": "",
+                "examples": [
+                  "计算四阶行列式，先通过行变换制造零，再按第一列展开降阶。",
+                  "计算四阶行列式，选择含零多的行展开，降为三阶计算。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "9802e457",
+          "kind": "topic",
+          "name": "Cramer法则",
+          "path": "线性代数/第一章 行列式与Gauss消元法/Cramer法则",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "4149541d",
+              "kind": "point",
+              "name": "Cramer法则及其应用",
+              "path": "线性代数/第一章 行列式与Gauss消元法/Cramer法则/Cramer法则及其应用",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "克莱姆法则用于求解方程个数等于未知量个数的线性方程组。**当系数行列式D≠0时，方程组有唯一解，且x_j = D_j / D**，其中D_j是将D的第j列换成常数项列所得行列式。对于齐次线性方程组，若D≠0则只有全零解；若有非零解则D=0。**该法则适用于理论推导，实际计算量较大**。",
+                "formulas": [
+                  "x_j = D_j / D (j=1,2,…,n)",
+                  "齐次方程组：D≠0 ⇔ 只有零解；有非零解 ⇒ D=0",
+                  "若D = det(A) ≠ 0，则x_j = D_j / D",
+                  "x = det(d, b, c) / det(a, b, c)",
+                  "y = det(a, d, c) / det(a, b, c)",
+                  "z = det(a, b, d) / det(a, b, c)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "用Cramer法则解三元方程组：计算系数行列式D，再分别计算D1,D2,D3，得x1=D1/D, x2=D2/D, x3=D3/D。",
+                  "解方程组 x+y=3, 2x-y=0，计算D= -3, D1= -3, D2= -6，得x=1, y=2。",
+                  "二阶方程组 a1x+b1y=c1, a2x+b2y=c2，解 x = det(c,b)/det(a,b)，y = det(a,c)/det(a,b)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "62627b6b",
+          "kind": "topic",
+          "name": "Gauss消元法",
+          "path": "线性代数/第一章 行列式与Gauss消元法/Gauss消元法",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "3cfebd10",
+              "kind": "point",
+              "name": "Gauss消元法解线性方程组",
+              "path": "线性代数/第一章 行列式与Gauss消元法/Gauss消元法/Gauss消元法解线性方程组",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "高斯消元法通过初等行变换将增广矩阵化为阶梯形，再回代求解。**消元过程：利用行变换消去下方未知数，化为阶梯形**；**回代过程：从最后一行开始依次解出未知数**。该方法适用于任意线性方程组，是解方程组的基本方法。",
+                "formulas": [
+                  "阶梯形方程组一般形式：x₁ + c₁₂x₂ + … + c₁ₙxₙ = d₁, x₂ + … + c₂ₙxₙ = d₂, …, xᵣ + … + cᵣₙxₙ = dᵣ, 0 = dᵣ₊₁",
+                  "解的情况：dᵣ₊₁ ≠ 0 无解；dᵣ₊₁ = 0 且 r = n 唯一解；dᵣ₊₁ = 0 且 r < n 无穷多解",
+                  "增广矩阵 (A|b) 经初等行变换化为阶梯形"
+                ],
+                "derivation": "",
+                "examples": [
+                  "解方程组：通过行变换化为阶梯形，如 x1+7x2-5x3=2, x2-x3=1, -6x3=18，回代得x3=-3, x2=-2, x1=1。",
+                  "例2：解方程组 x₁+2x₂-3x₃=-1, 2x₁+6x₂-3x₃=5, 3x₁+9x₂-10x₃=3, 2x₁+3x₂-6x₃=6。化为阶梯形后得 x₁+2x₂-3x₃=-1, x₂=1, 0=0, 0=0。取x₂为自由未知量，解得一般解：x₁ = -4/3, x₂ = 1, x₃ = 任意常数。",
+                  "解方程组 x+2y=5, 2x+3y=8，消元得 y=2, x=1。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "88b377ec",
+          "kind": "topic",
+          "name": "补充考点",
+          "path": "线性代数/第一章 行列式与Gauss消元法/补充考点",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": -1,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "3626358e",
+              "kind": "point",
+              "name": "矩阵乘积的行列式（体积伸缩率）",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/3626358e",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "矩阵乘积的行列式等于各矩阵行列式的乘积：**det(AB) = det(A)det(B)**。几何上，矩阵 A 表示一个线性变换，它将单位体积映射为体积为 |det(A)| 的平行多面体；连续施加变换 A 和 B 时，总体积伸缩率为各自伸缩率的乘积。因此，**行列式可视为线性变换的体积缩放率**。",
+                "formulas": [
+                  "det(AB) = det(A) * det(B)",
+                  "det(A^(-1)) = 1 / det(A)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "若 det(A)=2, det(B)=3，则 det(AB)=6，表示先经 B 再经 A 变换后体积放大 6 倍。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "7f2ebd5a",
+              "kind": "point",
+              "name": "过渡矩阵与体积缩放",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/7f2ebd5a",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "在基底变换中，过渡矩阵的行列式表示**体积元的缩放率**。若两组基之间的过渡矩阵为 P，则同一向量在不同基下的坐标变换通过 P 实现，而平行多面体的体积在新基下变为原体积乘以 |det(P)|。这体现了行列式在**坐标变换**中的几何作用，也是理解相似矩阵和特征值的基础。",
+                "formulas": [
+                  "V_new = |det(P)| * V_old"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二维空间中，基变换过渡矩阵 P = [[2,0],[0,3]]，则面积缩放率为 6，即新基下的单位正方形面积为原面积的 6 倍。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "38817575",
+              "kind": "point",
+              "name": "行列式的几何意义",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/38817575",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "行列式的绝对值表示由矩阵的行（或列）向量张成的平行多面体的**有向体积**。在二维中，两个向量张成的平行四边形的**有向面积**等于对应行列式的值；在三维中，三个向量张成的平行六面体的**有向体积**等于对应行列式的值。行列式的符号反映了向量组的**定向**（左手系或右手系）。这一几何解释有助于直观理解行列式的性质，如换行变号、倍加不变等。",
+                "formulas": [
+                  "det(A) = 有向体积（或面积）",
+                  "|det(A)| = 平行多面体的体积",
+                  "二阶行列式：|a₁ a₂; b₁ b₂| = a₁b₂ - a₂b₁，表示向量(a₁,a₂)和(b₁,b₂)张成的平行四边形有向面积",
+                  "三阶行列式：|a₁ a₂ a₃; b₁ b₂ b₃; c₁ c₂ c₃| = a₁b₂c₃ + a₂b₃c₁ + a₃b₁c₂ - a₃b₂c₁ - a₂b₁c₃ - a₁b₃c₂，表示三个向量张成的平行六面体有向体积",
+                  "n阶行列式：det(A) = Σ(-1)^t a_{1j₁}a_{2j₂}...a_{njₙ}，其中t为排列j₁j₂...jₙ的逆序数，表示n维平行体的有向容积",
+                  "det(a,b) = S(a,b)（有向面积）",
+                  "det(a,b,c) = V(a,b,c)（有向体积）",
+                  "二阶：det(a,b) = a₁b₂ - a₂b₁（两项对应两个有向矩形面积）",
+                  "三阶：det(a,b,c) = a₁b₂c₃ + a₂b₃c₁ + a₃b₁c₂ - a₃b₂c₁ - a₂b₁c₃ - a₁b₃c₂（六项对应六个有向长方体体积）",
+                  "det(a,b,c) > 0 等价于 (a × b) · c > 0",
+                  "n阶行列式展开：det(A) = Σ (-1)^t a1j1 a2j2 ... anjn",
+                  "二阶行列式 = a11a22 - a12a21",
+                  "A x = x₁·Ae₁ + x₂·Ae₂ + ... + xₙ·Aeₙ",
+                  "eᵢᵀ A = A的第i行",
+                  "A eⱼ = A的第j列",
+                  "det([[a,b],[c,d]]) = ad - bc",
+                  "面积缩放倍数 = |det(A)|",
+                  "det(A) = 0 表示变换后图形退化为一维"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二维向量 a=(1,2), b=(3,4)，行列式 det([1,2;3,4]) = 1*4 - 2*3 = -2，绝对值 2 为平行四边形面积，负号表示定向相反。",
+                  "计算二阶行列式 |2 3; 1 4| 的几何意义。解：行列式值 = 2×4 - 3×1 = 5，表示向量(2,3)和(1,4)张成的平行四边形有向面积为5，且因向量(2,3)逆时针旋转到(1,4)（叉积为正），面积取正值。",
+                  "三阶行列式表示平行六面体的有向体积，若某两列相等，则体积为0。",
+                  "设A = [[1,2],[3,4]]，则A·(1,0)ᵀ = (1,3)ᵀ，即第一列；A·(0,1)ᵀ = (2,4)ᵀ，即第二列。",
+                  "矩阵[[1,0],[0,-1]]的行列式为-1，表示变换后面积不变但图形关于x1轴镜像反转。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "86da6d23",
+              "kind": "point",
+              "name": "代数余子式的几何解释",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/86da6d23",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "代数余子式在几何上可理解为**低维体积的投影**。按某一行（列）展开行列式时，每个元素乘以对应的代数余子式，相当于将该行向量分解为各坐标方向的分量，每个分量与其余向量张成的低维平行多面体的有向体积相乘。这提供了展开定理的直观理解，并有助于记忆**行列式按行（列）展开**的公式。",
+                "formulas": [
+                  "det(A) = Σ_{j=1}^n a_ij * A_ij（按第 i 行展开）",
+                  "A_ij = (-1)^(i+j) * M_ij（代数余子式）"
+                ],
+                "derivation": "",
+                "examples": [
+                  "三阶行列式按第一行展开，每个元素 a_1j 乘以对应的代数余子式，几何上表示将平行六面体体积分解为三个方向的分量贡献。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "83272fbd",
+              "kind": "point",
+              "name": "高维平行多面体体积",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/83272fbd",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "行列式的几何意义可推广到 n 维：n 个 n 维向量张成的**平行多面体的有向体积**等于对应 n 阶行列式的值。这为理解高维空间中的体积和线性变换提供了直观工具，也是**体积元**概念的基础。在多重积分变量替换和微分几何中，行列式作为雅可比行列式出现，正是体积缩放率的体现。",
+                "formulas": [
+                  "V = |det([v1, v2, ..., vn])|"
+                ],
+                "derivation": "",
+                "examples": [
+                  "三维向量 (1,0,0), (0,1,0), (0,0,1) 张成的平行六面体体积为 1，对应单位矩阵行列式为 1。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "6ad98bcf",
+              "kind": "point",
+              "name": "线性代数的发展简史",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/6ad98bcf",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "线性代数源于解线性方程组，历史上第一个问题是线性方程组的求解，促进了行列式和矩阵理论的创立。**关孝和**最早提出行列式概念，**柯西**启用行列式名词并给出系统处理，**西尔维斯特**启用矩阵名词，**凯莱**引入矩阵乘法，**格拉斯曼**创建高维线性空间理论，**外尔斯特拉斯**完成二次型理论。考试中可能涉及这些历史贡献，但重点仍是现代线性代数的理论和方法。",
+                "formulas": [],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "3b5b00a5",
+              "kind": "point",
+              "name": "向量的混合积的几何解释",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/3b5b00a5",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "三个向量a,b,c的混合积定义为(a×b)·c，其**绝对值等于以a,b,c为棱的平行六面体的体积**。混合积的**符号**取决于三向量的顺序：若a,b,c组成**右手系**，则混合积为正；若组成**左手系**，则为负。混合积满足循环置换性质：(a×b)·c=(b×c)·a=(c×a)·b。几何上，|a×b|为底面平行四边形面积，c在a×b方向上的投影为高，故体积=底面积×高。",
+                "formulas": [
+                  "(a×b)·c = (b×c)·a = (c·a)×b",
+                  "|(a×b)·c| = |a×b|·|c|·|cosα| = 平行六面体体积"
+                ],
+                "derivation": "",
+                "examples": [
+                  "已知a=(1,0,0), b=(0,1,0), c=(0,0,1)，求混合积(a×b)·c。解：a×b=(0,0,1)，(a×b)·c=1，体积为1，且a,b,c构成右手系，符号为正。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "6235c9f1",
+              "kind": "point",
+              "name": "行列式化为对角形的几何解释",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/6235c9f1",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "通过**初等行变换**（某行加上另一行的k倍）将行列式化为上三角或对角形，其值不变。几何上，这相当于对平行四边形或平行六面体进行**切变**，保持底和高不变，因此面积或体积不变。最终对角形对应的几何图形是**矩形或长方体**，其面积或体积等于主对角线元素乘积，便于计算行列式值。",
+                "formulas": [
+                  "|a₁ a₂; b₁ b₂| = |a₁ a₂; 0 b₂ - (b₁/a₁)a₂|",
+                  "|a₁ a₂; b₁ b₂| = |a₁ 0; 0 b₂ - (b₁/a₁)a₂|"
+                ],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "8adc8aa2",
+              "kind": "point",
+              "name": "初等变换的几何意义",
+              "path": "线性代数/第一章 行列式与Gauss消元法/补充考点/8adc8aa2",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "基本初等矩阵对应三种初等变换，其几何意义为：**交换两行**对应关于标准轴（如x₂=x₁）或标准面的镜像反射；**某行乘以非零数**对应沿某一坐标轴方向的伸缩；**某行倍数加到另一行**对应沿某一坐标轴方向的切变。这些初等变换是理解一般矩阵变换的基础，可逆矩阵可分解为初等矩阵的乘积。",
+                "formulas": [
+                  "E₁（交换两行）: 镜像反射",
+                  "E₂（某行乘k）: 伸缩变换",
+                  "E₃（某行k倍加到另一行）: 切变变换"
+                ],
+                "derivation": "",
+                "examples": [
+                  "矩阵T = [[0,1],[1,0]]作用于点P(a,b)得P₁(b,a)，即关于直线x₂=x₁的对称点。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f050a49",
+      "kind": "chapter",
+      "name": "第二章 矩阵",
+      "path": "线性代数/第二章 矩阵",
+      "structure": {
+        "source": "",
+        "chapter_no": ""
+      },
+      "outline": {
+        "in_syllabus": true,
+        "level": "",
+        "syllabus_source": ""
+      },
+      "exam": {
+        "frequency": 0,
+        "years": [],
+        "types": [],
+        "scores": [],
+        "notes": ""
+      },
+      "content": {
+        "concept": "",
+        "formulas": [],
+        "derivation": "",
+        "examples": []
+      },
+      "methods": [],
+      "personal": {
+        "mastery": 100,
+        "error_count": 0,
+        "error_types": {},
+        "notes": ""
+      },
+      "children": [
+        {
+          "id": "cc85a622",
+          "kind": "topic",
+          "name": "矩阵的概念",
+          "path": "线性代数/第二章 矩阵/矩阵的概念",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "ddca7fd9",
+              "kind": "point",
+              "name": "矩阵的定义与特殊矩阵",
+              "path": "线性代数/第二章 矩阵/矩阵的概念/矩阵的定义与特殊矩阵",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "矩阵是由m×n个数排成的m行n列的数表，加上括号表示，记为A=(aᵢⱼ)ₘₓₙ。**特殊矩阵**包括行阶梯形矩阵：满足（1）零行位于最下方；（2）非零行的非零首元的列标随行标递增。矩阵的**增广矩阵**是由线性方程组的系数和常数项排成的数表，系数矩阵是仅由系数排成的矩阵。",
+                "formulas": [
+                  "矩阵A = (aᵢⱼ)ₘₓₙ = [a₁₁ a₁₂ … a₁ₙ; a₂₁ a₂₂ … a₂ₙ; …; aₘ₁ aₘ₂ … aₘₙ]",
+                  "增广矩阵 Ã = [A | b]",
+                  "A = (a_ij)_s×n",
+                  "det A = |A|",
+                  "E = diag(1,1,...,1)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "方程组 x₁+2x₂-3x₃=-1, 2x₁+6x₂-3x₃=5 的增广矩阵为 [1 2 -3 -1; 2 6 -3 5]",
+                  "设A为3阶方阵，若A的主对角线元素全为2，其余元素为0，则A为数量矩阵，且A=2E。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "939214a1",
+          "kind": "topic",
+          "name": "矩阵的运算",
+          "path": "线性代数/第二章 矩阵/矩阵的运算",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "4d6d4353",
+              "kind": "point",
+              "name": "矩阵的加法与数乘",
+              "path": "线性代数/第二章 矩阵/矩阵的运算/矩阵的加法与数乘",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 2,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算",
+                  "判断"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 2
+                }
+              },
+              "content": {
+                "concept": "矩阵的加法要求两个矩阵**同型**，对应元素相加。数乘是数k与矩阵A的每个元素相乘。加法和数乘统称为矩阵的线性运算，满足八条运算律：加法交换律、结合律、零矩阵存在、负矩阵存在、1A=A、数乘结合律、数乘对加法分配律、数乘对数的加法分配律。矩阵的差定义为A-B=A+(-B)。",
+                "formulas": [
+                  "(A+B)_ij = a_ij + b_ij",
+                  "(kA)_ij = k·a_ij",
+                  "A - B = A + (-B)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,2],[3,4]]，B=[[0,1],[1,0]]，则A+B=[[1,3],[4,4]]，2A=[[2,4],[6,8]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "da92a68c",
+              "kind": "point",
+              "name": "矩阵的乘法",
+              "path": "线性代数/第二章 矩阵/矩阵的运算/矩阵的乘法",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 7,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算",
+                  "解答",
+                  "填空",
+                  "判断"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 5
+                }
+              },
+              "content": {
+                "concept": "矩阵A(s×m)与B(m×n)的乘积C=AB是s×n矩阵，其元素c_ij等于A的第i行与B的第j列对应元素乘积之和。**矩阵乘法不满足交换律**，即AB≠BA一般成立；**不满足消去律**，即AC=BC且C≠O不能推出A=B；**AB=O不一定有A=O或B=O**。乘法满足结合律、数乘结合律、分配律。方阵的幂定义为A^k（k个A连乘），A^0=E，且A^k·A^l=A^(k+l)，(A^k)^l=A^(kl)。矩阵多项式f(A)=a_m A^m+...+a_1 A+a_0 E。",
+                "formulas": [
+                  "c_ij = Σ_{k=1}^{m} a_ik b_kj",
+                  "A^k = A·A·...·A (k个)",
+                  "A^0 = E",
+                  "f(A) = a_m A^m + ... + a_1 A + a_0 E",
+                  "(AB)_{ij} = Σ_k a_{ik} b_{kj}",
+                  "A·d = d₁a₁ + d₂a₂ + ... + dₙaₙ",
+                  "AB ≠ BA（一般情况）",
+                  "IA = AI = A",
+                  "A⁻¹A = AA⁻¹ = I",
+                  "AB 表示先实施B变换再实施A变换",
+                  "一般地，AB ≠ BA",
+                  "消去律不成立：AB=AC 不一定有 B=C"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,0],[0,0]]，B=[[0,0],[1,0]]，则AB=[[0,0],[0,0]]=O，但A≠O且B≠O，说明AB=O不一定有A=O或B=O。",
+                  "A=[[1,2],[3,4]], B=[[0,1],[1,0]]，则AB=[[2,1],[4,3]]。",
+                  "设A = [[1,2],[3,4]]，B = [[5,6],[7,8]]，则AB = [[19,22],[43,50]]，BA = [[23,34],[31,46]]，显然AB ≠ BA，体现了矩阵乘法不满足交换律。",
+                  "先关于x1轴反射（矩阵A=[[1,0],[0,-1]]）再关于直线x2=x1反射（矩阵B=[[0,1],[1,0]]），复合变换BA=[[0,1],[-1,0]]，相当于逆时针旋转90°；若交换顺序则得到顺时针旋转90°，故AB≠BA。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "236d24c5",
+              "kind": "point",
+              "name": "矩阵的转置",
+              "path": "线性代数/第二章 矩阵/矩阵的运算/矩阵的转置",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "填空",
+                  "判断"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 3
+                }
+              },
+              "content": {
+                "concept": "矩阵A的转置A^T是将A的行列互换得到的矩阵。转置满足运算规律：(A^T)^T=A，(kA)^T=kA^T，(A+B)^T=A^T+B^T，(AB)^T=B^T A^T。**对称矩阵**满足A^T=A，即a_ij=a_ji；**反对称矩阵**满足A^T=-A，即a_ij=-a_ji且主对角元为0。任意矩阵A，A^T A和AA^T均为对称矩阵。奇数阶反对称矩阵的行列式为零。",
+                "formulas": [
+                  "(A^T)_ij = a_ji",
+                  "(AB)^T = B^T A^T",
+                  "A^T = A (对称矩阵)",
+                  "A^T = -A (反对称矩阵)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,2],[3,4]]，则A^T=[[1,3],[2,4]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "8a2e2843",
+          "kind": "topic",
+          "name": "可逆矩阵",
+          "path": "线性代数/第二章 矩阵/可逆矩阵",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "cd86bd12",
+              "kind": "point",
+              "name": "逆矩阵的定义与性质",
+              "path": "线性代数/第二章 矩阵/可逆矩阵/逆矩阵的定义与性质",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "判断"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 2
+                }
+              },
+              "content": {
+                "concept": "设A为n阶方阵，若存在n阶矩阵B使得AB=BA=E，则称A可逆，B为A的逆矩阵，记为A^{-1}。**逆矩阵唯一**。可逆的充要条件是|A|≠0。逆矩阵满足性质：(A^{-1})^{-1}=A，(AB)^{-1}=B^{-1}A^{-1}，(kA)^{-1}=k^{-1}A^{-1}（k≠0），(A^T)^{-1}=(A^{-1})^T，|A^{-1}|=|A|^{-1}。若AB=E（或BA=E），则A与B互逆。",
+                "formulas": [
+                  "AB = BA = E",
+                  "A^{-1} = A* / |A|",
+                  "(AB)^{-1} = B^{-1} A^{-1}",
+                  "|A^{-1}| = 1/|A|",
+                  "A A^{-1} = A^{-1} A = E"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,2],[3,9]]，|A|=3≠0，A可逆。A* = [[9,-2],[-3,1]]，A^{-1} = (1/3)[[9,-2],[-3,1]] = [[3,-2/3],[-1,1/3]]。",
+                  "求A=[[1,2],[3,4]]的逆，利用伴随矩阵法得A^{-1}=[[-2,1],[1.5,-0.5]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "a4289d94",
+              "kind": "point",
+              "name": "逆矩阵的求法",
+              "path": "线性代数/第二章 矩阵/可逆矩阵/逆矩阵的求法",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 7,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "计算",
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 4
+                }
+              },
+              "content": {
+                "concept": "求逆矩阵的方法主要有：1. **伴随矩阵法**：A^{-1} = A* / |A|，其中A*为伴随矩阵（由代数余子式转置构成）。2. **初等变换法**：对增广矩阵(A|E)进行初等行变换，化为(E|A^{-1})。3. **定义法**：利用AB=E求B。伴随矩阵法适用于低阶矩阵，初等变换法适用于高阶。利用逆矩阵可解矩阵方程AX=B得X=A^{-1}B，YA=C得Y=CA^{-1}。",
+                "formulas": [
+                  "A^{-1} = A* / |A|",
+                  "(A|E) → (E|A^{-1})",
+                  "AX = B ⇒ X = A^{-1}B",
+                  "YA = C ⇒ Y = CA^{-1}",
+                  "(A | E) --行变换--> (E | A⁻¹)",
+                  "A^{-1} = (1/|A|) A*",
+                  "(A|E) 行变换 → (E|A^{-1})"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,2],[3,9]]，|A|=3，A* = [[9,-2],[-3,1]]，A^{-1} = (1/3)[[9,-2],[-3,1]]。",
+                  "设 A = [[1,3,-2],[3,0,1],[-1,1,-1]]，求 A⁻¹。关键：对 (A|E) 进行行变换，最终得到 A⁻¹ = [[1,1,-3],[2,3,-7],[3,4,-9]]。",
+                  "用初等变换求A=[[1,2],[3,4]]的逆，对(A|E)变换得A^{-1}=[[-2,1],[1.5,-0.5]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "c8149a63",
+          "kind": "topic",
+          "name": "分块矩阵",
+          "path": "线性代数/第二章 矩阵/分块矩阵",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "59aa17c8",
+              "kind": "point",
+              "name": "分块矩阵的运算",
+              "path": "线性代数/第二章 矩阵/分块矩阵/分块矩阵的运算",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 2,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "分块矩阵是将矩阵用横线和纵线分成若干子块，每个子块作为元素。分块矩阵的运算规则与普通矩阵类似：**加法**要求分块方式相同且对应子块同型；**数乘**是每个子块乘以数；**乘法**要求子块划分满足可乘条件，且运算时按块进行。特殊分块矩阵如对角分块矩阵diag(A_1,A_2,...,A_s)的行列式等于各子块行列式之积，逆矩阵为diag(A_1^{-1},A_2^{-1},...,A_s^{-1})。",
+                "formulas": [
+                  "A = [A_11 A_12; A_21 A_22]",
+                  "det(diag(A_1,...,A_s)) = det(A_1)...det(A_s)",
+                  "(diag(A_1,...,A_s))^{-1} = diag(A_1^{-1},...,A_s^{-1})",
+                  "A+B = (A_ij + B_ij)",
+                  "kA = (k A_ij)",
+                  "(A^T)_ij = (A_ji)^T",
+                  "AB = (Σ A_ik B_kj)",
+                  "若 A = diag(A1, A2, ..., As)，则 A⁻¹ = diag(A1⁻¹, A2⁻¹, ..., As⁻¹)",
+                  "若 A = [[B, O], [C, D]]，则 A⁻¹ = [[B⁻¹, O], [-D⁻¹CB⁻¹, D⁻¹]]",
+                  "若 A = [[B, C], [O, D]]，则 A⁻¹ = [[B⁻¹, -B⁻¹CD⁻¹], [O, D⁻¹]]",
+                  "若 A = [[O, B], [C, D]]，则 A⁻¹ = [[-C⁻¹DB⁻¹, C⁻¹], [B⁻¹, O]]",
+                  "r([[A, O], [O, B]]) = r(A) + r(B)",
+                  "det(diag(A,B)) = det(A) det(B)",
+                  "(diag(A,B))^{-1} = diag(A^{-1}, B^{-1})"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,0,0],[0,2,0],[0,0,3]]，分块为A=diag(1,2,3)，则|A|=1×2×3=6，A^{-1}=diag(1,1/2,1/3)。",
+                  "设 A 按列分块为 A = (α1, α2, α3)，B 按列分块为 B = (β1, β2)，求 AB 的列分块表示。关键：AB = (Aβ1, Aβ2)，即 AB 的列是 A 乘以 B 的列向量。",
+                  "设 A = [[1, 0, 0], [0, 2, 0], [0, 0, 3]]，求 A⁻¹。关键：A 为分块对角矩阵，直接对每个对角元素求倒数，得 A⁻¹ = [[1, 0, 0], [0, 1/2, 0], [0, 0, 1/3]]。",
+                  "求分块矩阵[[A,0],[0,B]]的逆，直接得[[A^{-1},0],[0,B^{-1}]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "ab9d6342",
+          "kind": "topic",
+          "name": "矩阵的初等变换",
+          "path": "线性代数/第二章 矩阵/矩阵的初等变换",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "43dc1e18",
+              "kind": "point",
+              "name": "初等变换与初等矩阵",
+              "path": "线性代数/第二章 矩阵/矩阵的初等变换/初等变换与初等矩阵",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "方程组的初等变换有三种：**交换两个方程的位置**、**将一个方程乘以非零常数**、**将一个方程的k倍加到另一个方程**。这些变换保持方程组的**同解性**，称为同解变换。对应地，矩阵的**行初等变换**有三种：交换两行、某行乘以非零常数、某行的k倍加到另一行。通过行初等变换可将矩阵化为**行阶梯形矩阵**。",
+                "formulas": [
+                  "行初等变换：rᵢ ↔ rⱼ, rᵢ ← k rᵢ (k≠0), rᵢ ← rᵢ + k rⱼ",
+                  "E(i,j) 交换i,j行",
+                  "E(i(k)) 第i行乘k",
+                  "E(i,j(k)) 第i行k倍加到第j行",
+                  "A可逆 ⇔ A = P_1 P_2 ... P_s (P_i为初等矩阵)",
+                  "E(i,j) 表示交换 i,j 两行（列）的初等矩阵",
+                  "E(i(k)) 表示第 i 行（列）乘以 k 的初等矩阵",
+                  "E(i,j(k)) 表示第 j 行（列）的 k 倍加到第 i 行（列）的初等矩阵",
+                  "E(i,j)⁻¹ = E(i,j)",
+                  "E(i(k))⁻¹ = E(i(1/k))",
+                  "E(i,j(k))⁻¹ = E(i,j(-k))",
+                  "E(i,j) 交换第i,j行",
+                  "E(ij(k)) 第i行加第j行k倍"
+                ],
+                "derivation": "",
+                "examples": [
+                  "对增广矩阵 [1 2 -3 -1; 2 6 -3 5] 进行行变换：r₂ ← r₂ - 2r₁ 得 [1 2 -3 -1; 0 2 3 7]",
+                  "对A=[[1,2],[3,4]]，交换两行得到[[3,4],[1,2]]，相当于左乘E(1,2)=[[0,1],[1,0]]。",
+                  "设 A 为 3×3 矩阵，交换 A 的第 1 行和第 2 行，相当于左乘初等矩阵 E(1,2)。",
+                  "用初等行变换将矩阵化为行最简形。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "49e76db6",
+          "kind": "topic",
+          "name": "矩阵的秩",
+          "path": "线性代数/第二章 矩阵/矩阵的秩",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "c743fcfb",
+              "kind": "point",
+              "name": "矩阵的秩的定义与性质",
+              "path": "线性代数/第二章 矩阵/矩阵的秩/矩阵的秩的定义与性质",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 7,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "填空",
+                  "判断"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 6
+                }
+              },
+              "content": {
+                "concept": "矩阵的秩是矩阵中**最高阶非零子式的阶数**，记为r(A)。零矩阵的秩为0。秩的性质：r(A)≤min(m,n)；r(A^T)=r(A)；r(kA)=r(A)（k≠0）；r(A+B)≤r(A)+r(B)；r(AB)≤min(r(A),r(B))；若A可逆，则r(AB)=r(B)，r(BA)=r(B)；r(A)=n当且仅当|A|≠0（n阶方阵）。伴随矩阵的秩满足：r(A*)=n（若r(A)=n），r(A*)=1（若r(A)=n-1），r(A*)=0（若r(A)<n-1）。",
+                "formulas": [
+                  "r(A) = 最高阶非零子式的阶数",
+                  "r(A) ≤ min(m,n)",
+                  "r(AB) ≤ min(r(A), r(B))",
+                  "r(A*) = n, 1, 0 分别对应 r(A)=n, n-1, <n-1",
+                  "0 ≤ r(A) ≤ min(m,n)",
+                  "r(A) = 0 ⇔ A = O",
+                  "r(A^T) = r(A)",
+                  "r(A) = n ⇔ A 可逆（n 阶矩阵）",
+                  "r(O) = 0",
+                  "r(kA) = r(A) (k ≠ 0)，r(0A) = 0",
+                  "r(A+B) ≤ r(A)+r(B)",
+                  "r(AB) ≤ min(r(A),r(B))"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,2,3],[2,4,6],[0,0,0]]，最高阶非零子式为1阶，r(A)=1。",
+                  "求矩阵 A = [[1,1,3,0],[2,1,2,1],[1,1,5,2]] 的秩。关键：通过初等行变换化为阶梯形，非零行数即为秩。",
+                  "求矩阵 A = [[2,3,1,-1],[-1,2,6,1],[2,0,3,9],[-1,1,-2,0]] 的秩。通过初等行变换化为阶梯形，得到非零行数为 3，故 r(A) = 3。",
+                  "求矩阵[[1,2,3],[2,4,6],[3,6,9]]的秩，因行成比例，秩为1。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "8a40a004",
+              "kind": "point",
+              "name": "秩的求法",
+              "path": "线性代数/第二章 矩阵/矩阵的秩/秩的求法",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "求矩阵的秩常用方法：1. **初等变换法**：通过初等行变换将矩阵化为阶梯形，非零行的行数即为秩。2. **子式法**：计算各阶子式，找到最高阶非零子式。初等变换法更常用，因为初等变换不改变矩阵的秩。",
+                "formulas": [
+                  "r(A) = 阶梯形矩阵中非零行的行数",
+                  "阶梯形矩阵的秩 = 非零行数",
+                  "初等变换不改变秩",
+                  "r(A) = 行阶梯形中非零行数"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设A=[[1,2,3],[2,4,6],[1,1,1]]，初等行变换化为阶梯形[[1,2,3],[0,-1,-2],[0,0,0]]，非零行2行，r(A)=2。",
+                  "求矩阵 A = [[1,1,2,3],[2,0,2,3],[3,0,0,3]] 的秩。关键：进行初等行变换，化为阶梯形，得到非零行数为 3，所以 r(A) = 3。",
+                  "对矩阵 A 进行初等行变换，化为阶梯形，数非零行数即可得秩。",
+                  "对矩阵做行变换化为阶梯形，数非零行。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "52a461a0",
+              "kind": "point",
+              "name": "矩阵等价与秩",
+              "path": "线性代数/第二章 矩阵/矩阵的秩/矩阵等价与秩",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "若矩阵 A 与 B 等价（即 A 可通过初等变换化为 B），则 **r(A) = r(B)**。任意矩阵 A 都等价于标准形 [[E_r, O], [O, O]]，其中 r = r(A)，且标准形**唯一**。",
+                "formulas": [
+                  "A ≅ B ⇒ r(A) = r(B)",
+                  "A 等价于 [[E_r, O], [O, O]]，r = r(A)"
+                ],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "dd3692b1",
+          "kind": "topic",
+          "name": "未分类",
+          "path": "线性代数/第二章 矩阵/未分类",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": []
+        },
+        {
+          "id": "ce9f910a",
+          "kind": "topic",
+          "name": "补充考点",
+          "path": "线性代数/第二章 矩阵/补充考点",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": -1,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "fcb8630b",
+              "kind": "point",
+              "name": "矩阵秩的不等式",
+              "path": "线性代数/第二章 矩阵/补充考点/fcb8630b",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "矩阵的秩满足多个重要不等式：**r(A+B) ≤ r(A) + r(B)**；**r(AB) ≤ min{r(A), r(B)}**；**r(A) + r(B) - m ≤ r(AB)**（A 为 s×m，B 为 m×n）；**max{r(A), r(B)} ≤ r(A, B) ≤ r(A) + r(B)**。这些不等式在证明和计算中常用。",
+                "formulas": [
+                  "r(A+B) ≤ r(A) + r(B)",
+                  "r(AB) ≤ min{r(A), r(B)}",
+                  "r(A) + r(B) - m ≤ r(AB)",
+                  "max{r(A), r(B)} ≤ r(A, B) ≤ r(A) + r(B)"
+                ],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "92c37d6a",
+              "kind": "point",
+              "name": "坐标与过渡矩阵",
+              "path": "线性代数/第二章 矩阵/补充考点/92c37d6a",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "取定基后，向量与坐标**一一对应**。两组基之间的变换矩阵称为**过渡矩阵**，过渡矩阵**可逆**。若向量在旧基和新基下的坐标分别为X和Y，则X=CY，其中C为过渡矩阵。",
+                "formulas": [
+                  "(η1,...,ηn)=(ε1,...,εn)C",
+                  "X=CY",
+                  "(β₁, β₂, ..., βₙ) = (α₁, α₂, ..., αₙ) P",
+                  "x = P x'  （x为α基下坐标，x'为β基下坐标）",
+                  "x' = P⁻¹ x"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二维空间中，基α₁, α₂到基β₁, β₂的过渡矩阵P = [[1, -1], [-1/2, 3/2]]（按βᵢ在α基下的坐标排列）。若向量a在α基下坐标为(-2,2)，则a在β基下坐标为P⁻¹(-2,2)ᵀ = (2,1)ᵀ。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "6c9e98c9",
+              "kind": "point",
+              "name": "正交矩阵",
+              "path": "线性代数/第二章 矩阵/补充考点/6c9e98c9",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "n阶实矩阵Q满足Q^T Q=E，则称Q为**正交矩阵**。正交矩阵可逆，且Q^{-1}=Q^T。其**列（行）向量**构成R^n的标准正交基。",
+                "formulas": [
+                  "Q^T Q=E",
+                  "Q^{-1}=Q^T",
+                  "Q^T也是正交矩阵"
+                ],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "0fe9ecce",
+              "kind": "point",
+              "name": "线性变换的矩阵",
+              "path": "线性代数/第二章 矩阵/补充考点/0fe9ecce",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "线性变换在给定基下的作用由**矩阵**表示。设基为ε1,...,εn，T(εj)=Σa_ij ε_i，则矩阵A=(a_ij)称为T在该基下的矩阵。向量坐标变换满足Y=AX。",
+                "formulas": [
+                  "T(ε1,...,εn)=(ε1,...,εn)A",
+                  "Y=AX",
+                  "y = Kx",
+                  "K = [kᵢⱼ] (m×n 矩阵)",
+                  "yᵢ = Σⱼ₌₁ⁿ kᵢⱼxⱼ (i=1,...,m)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "求线性变换在自然基下的矩阵，需计算T(e_i)的坐标。",
+                  "设 K = [[1,2],[3,4]]，x = [1,1]ᵀ，则 y = Kx = [3,7]ᵀ。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "f370a859",
+              "kind": "point",
+              "name": "线性映射的矩阵表示",
+              "path": "线性代数/第二章 矩阵/补充考点/f370a859",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "线性映射可用矩阵表示，例如二维线性映射 y=Kx，其中 K 是 2×2 矩阵，将平面 π₁ 上的向量映射到平面 π₂ 上的向量。矩阵 K 决定了映射的具体效果，如旋转、缩放、投影等。**线性映射的矩阵表示**是线性代数的核心内容，考试中需掌握由矩阵确定线性映射的方法，以及通过矩阵运算研究映射的性质（如可逆性、秩等）。",
+                "formulas": [],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "39645121",
+              "kind": "point",
+              "name": "旋转矩阵的几何意义",
+              "path": "线性代数/第二章 矩阵/补充考点/39645121",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "二阶旋转矩阵A = [[cosθ, -sinθ],[sinθ, cosθ]]作用于向量时，保持向量长度不变，仅将其逆时针旋转θ角度。旋转矩阵的行向量和列向量分别随θ变化而旋转，但方向相反，体现了正交矩阵的性质。**旋转矩阵的乘积对应旋转角度的相加**，即Aⁿ对应旋转nθ角度。",
+                "formulas": [
+                  "A = [[cosθ, -sinθ],[sinθ, cosθ]]",
+                  "Aⁿ = [[cos(nθ), -sin(nθ)],[sin(nθ), cos(nθ)]]",
+                  "A·i = (cosθ, sinθ)ᵀ",
+                  "A·j = (-sinθ, cosθ)ᵀ",
+                  "T(1(k)) = [[k,0],[0,1]] 表示沿x1轴伸缩k倍",
+                  "T(2(k)) = [[1,0],[0,k]] 表示沿x2轴伸缩k倍",
+                  "T(1(0)) = [[0,0],[0,1]] 表示投影到x2轴",
+                  "T(1(-1)) = [[-1,0],[0,1]] 表示关于x2轴的镜像反射",
+                  "切变矩阵：[[1,k],[0,1]] 表示沿x1方向切变，[[1,0],[k,1]] 表示沿x2方向切变"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设θ = π/2，旋转矩阵A = [[0, -1],[1, 0]]，作用于向量c = (1,0)ᵀ，得到Ac = (0,1)ᵀ，即向量逆时针旋转90°。",
+                  "点P(a,b)经矩阵[[0,0],[0,1]]变换后变为(0,b)，即投影到x2轴；经[[-1,0],[0,1]]变换后变为(-a,b)，即关于x2轴的镜像反射。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "1a03b0f3",
+              "kind": "point",
+              "name": "矩阵与线性变换的关系",
+              "path": "线性代数/第二章 矩阵/补充考点/1a03b0f3",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "**任意矩阵都对应一个线性变换**，反之，从Rⁿ到Rᵐ的线性变换也可用矩阵表示，两者一一对应。线性变换的加法、乘法、数乘和逆分别对应矩阵的加法、乘法、数乘和逆。**求线性变换对应矩阵的方法**：将标准基向量e₁, e₂, ..., eₙ分别代入变换，所得结果作为矩阵的列向量。",
+                "formulas": [
+                  "T(α+β) = T(α) + T(β)",
+                  "T(kα) = kT(α)",
+                  "矩阵A的列向量 = [T(e₁), T(e₂), ..., T(eₙ)]"
+                ],
+                "derivation": "",
+                "examples": [
+                  "旋转变换T将向量逆时针旋转θ角，则T(e₁) = (cosθ, sinθ)ᵀ，T(e₂) = (-sinθ, cosθ)ᵀ，故对应矩阵为[[cosθ, -sinθ],[sinθ, cosθ]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "77008401",
+              "kind": "point",
+              "name": "伴随矩阵",
+              "path": "线性代数/第二章 矩阵/补充考点/77008401",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 2,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "",
+                "formulas": [],
+                "derivation": "",
+                "examples": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0fabe73f",
+      "kind": "chapter",
+      "name": "第四章 线性方程组",
+      "path": "线性代数/第四章 线性方程组",
+      "structure": {
+        "source": "",
+        "chapter_no": ""
+      },
+      "outline": {
+        "in_syllabus": true,
+        "level": "",
+        "syllabus_source": ""
+      },
+      "exam": {
+        "frequency": 0,
+        "years": [],
+        "types": [],
+        "scores": [],
+        "notes": ""
+      },
+      "content": {
+        "concept": "",
+        "formulas": [],
+        "derivation": "",
+        "examples": []
+      },
+      "methods": [],
+      "personal": {
+        "mastery": 100,
+        "error_count": 0,
+        "error_types": {},
+        "notes": ""
+      },
+      "children": [
+        {
+          "id": "388c3378",
+          "kind": "topic",
+          "name": "线性方程组的解",
+          "path": "线性代数/第四章 线性方程组/线性方程组的解",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "c5d2ade8",
+              "kind": "point",
+              "name": "线性方程组有解的条件",
+              "path": "线性代数/第四章 线性方程组/线性方程组的解/线性方程组有解的条件",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "对于线性方程组，通过Gauss消元化为阶梯形后，根据**增广矩阵**的行阶梯形判断解的情况：若出现**矛盾方程**（0 = d，d≠0）则无解；若**系数矩阵的秩**等于**增广矩阵的秩**且等于未知量个数n，则**有唯一解**；若秩相等但小于n，则**有无穷多解**。用阶梯形矩阵表示：dᵣ₊₁ ≠ 0 无解；dᵣ₊₁ = 0 且 r = n 唯一解；dᵣ₊₁ = 0 且 r < n 无穷多解。",
+                "formulas": [
+                  "设r为系数矩阵的秩，则：r(A) ≠ r(Ã) 无解；r(A) = r(Ã) = n 唯一解；r(A) = r(Ã) < n 无穷多解",
+                  "AX=b 有解 ⇔ r(A) = r(A|b)",
+                  "唯一解 ⇔ r(A) = r(A|b) = n",
+                  "无穷多解 ⇔ r(A) = r(A|b) < n",
+                  "rank(A) = rank(A|b) = n ⇒ 唯一解",
+                  "rank(A) = rank(A|b) < n ⇒ 无穷多解",
+                  "rank(A) ≠ rank(A|b) ⇒ 无解",
+                  "r(A) = r(A|b) 时有解",
+                  "r(A) = r(A|b) = n 时唯一解",
+                  "r(A) = r(A|b) < n 时无穷多解",
+                  "r(A) ≠ r(A|b) 时无解",
+                  "AX=b有解 ⇔ r(A)=r(A|b)",
+                  "唯一解 ⇔ r(A)=r(A|b)=n",
+                  "无穷多解 ⇔ r(A)=r(A|b)<n"
+                ],
+                "derivation": "",
+                "examples": [
+                  "例3：方程组 x₁+2x₂-3x₃=-1, 2x₁+6x₂-3x₃=5, 3x₁+9x₂-10x₃=4 化为阶梯形后出现 0=5，故无解。",
+                  "设方程组x1+x2=1, 2x1+2x2=2，A=[[1,1],[2,2]]，b=[1,2]^T，r(A)=1，r(A|b)=1，且n=2，所以有无穷多解。",
+                  "判断方程组 x1+x2=1, 2x1+2x2=3 是否有解。系数矩阵秩为1，增广矩阵秩为2，秩不等，故无解。",
+                  "判断方程组 x1+x2=1, 2x1+2x2=3 是否有解。系数矩阵秩为1，增广矩阵秩为2，不等，故无解。",
+                  "判断方程组 x+y=1, 2x+2y=2 的解，r(A)=1, r(A|b)=1<2，无穷多解。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "a1923e95",
+              "kind": "point",
+              "name": "齐次线性方程组",
+              "path": "线性代数/第四章 线性方程组/线性方程组的解/齐次线性方程组",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 4,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算",
+                  "判断"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 4
+                }
+              },
+              "content": {
+                "concept": "齐次线性方程组是常数项全为零的线性方程组。它**必有解**（至少零解）。当**系数矩阵的秩r等于未知量个数n**时，只有**全零解**；当**r < n**时，有**非零解**（无穷多解）。特别地，若方程个数s小于未知量个数n，则**必有非零解**。对于n元齐次方程组，系数行列式D≠0是只有全零解的**充要条件**。",
+                "formulas": [
+                  "齐次方程组：a₁₁x₁ + … + a₁ₙxₙ = 0, …, aₛ₁x₁ + … + aₛₙxₙ = 0",
+                  "n元齐次方程组只有全零解 ⇔ 系数行列式 D ≠ 0",
+                  "解的情况：r(A) ≠ r(Ã) 无解；r(A) = r(Ã) = n 唯一解；r(A) = r(Ã) < n 无穷多解",
+                  "AX=0 有非零解 ⇔ r(A) < n",
+                  "基础解系含 n - r(A) 个向量",
+                  "通解 X = c_1 ξ_1 + ... + c_{n-r} ξ_{n-r}",
+                  "通解 X = η* + c_1 ξ_1 + ... + c_{n-r} ξ_{n-r}",
+                  "Ax=0 有非零解 ⇔ r(A) < n",
+                  "基础解系向量个数 = n - r(A)",
+                  "通解：x = c1ξ1 + c2ξ2 + ... + c_{n-r}ξ_{n-r}",
+                  "AX=0有非零解 ⇔ r(A)<n",
+                  "若A为n阶方阵，有非零解 ⇔ |A|=0",
+                  "X = η* + k1ξ1 + ... + k_{n-r}ξ_{n-r}"
+                ],
+                "derivation": "",
+                "examples": [
+                  "齐次方程组 x₁ + 2x₂ = 0, 2x₁ + 4x₂ = 0 的系数行列式 D = 0，故有非零解，如 x₁ = -2, x₂ = 1。",
+                  "例4：解方程组 x₁+x₂-3x₄-x₅=-2, x₁-x₂+2x₃-x₄=1, 4x₁-2x₂+6x₃+3x₄-4x₅=7, 2x₁+4x₂-2x₃+4x₄-7x₅=1。化为阶梯形后得 r=3, n=5，取x₃,x₄为自由未知量，写出一般解。",
+                  "设方程组x1+x2=0, 2x1+2x2=0，A=[[1,1],[2,2]]，r(A)=1，n=2，基础解系含1个向量，取ξ=[1,-1]^T，通解为X=c[1,-1]^T。",
+                  "设方程组x1+x2=1, 2x1+2x2=2，特解η*=[1,0]^T，基础解系ξ=[1,-1]^T，通解X=[1,0]^T+c[1,-1]^T。",
+                  "求齐次方程组 x1+x2+x3=0, 2x1+2x2+2x3=0 的基础解系。系数矩阵秩为1，n=3，基础解系含2个向量，取 x2=1,x3=0 得 ξ1=(-1,1,0)^T，取 x2=0,x3=1 得 ξ2=(-1,0,1)^T。",
+                  "方程组 x+y=0, 2x+2y=0，r(A)=1<2，有非零解，基础解系含1个向量。",
+                  "解方程组 x+y=1, 2x+2y=2，特解(1,0)，齐次通解k(-1,1)，通解为(1-k, k)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "4a420152",
+              "kind": "point",
+              "name": "非齐次线性方程组",
+              "path": "线性代数/第四章 线性方程组/线性方程组的解/非齐次线性方程组",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "",
+                "formulas": [],
+                "derivation": "",
+                "examples": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "83b964ef",
+              "kind": "point",
+              "name": "线性方程组求解综合",
+              "path": "线性代数/第四章 线性方程组/线性方程组的解/线性方程组求解综合",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 2,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 2
+                }
+              },
+              "content": {
+                "concept": "本知识点为**线性代数复习课**核心，涵盖**齐次**与**非齐次线性方程组**的完整求解流程。对于齐次方程组，需用**高斯消元法**将增广矩阵化为行最简形，求出**一般解**，进而确定**基础解系**，最终写出**通解**（基础解系的线性组合）。对于非齐次方程组，除求一般解外，还需**求出一个特解**，并写出其**导出组**（对应齐次方程组）的一般解与基础解系，最终通解为**特解加上导出组通解**。考试中需注意**自由未知量**的选取与**通解形式**的规范表达。",
+                "formulas": [
+                  "齐次通解: x = c1·η1 + c2·η2 + … + ck·ηk",
+                  "非齐次通解: x = x* + c1·η1 + c2·η2 + … + ck·ηk"
+                ],
+                "derivation": "",
+                "examples": [
+                  "例：求解非齐次方程组 x1+2x2+x3=1, 2x1+4x2+2x3=2。步骤：①高斯消元得 x1=1-2x2-x3（x2,x3自由）；②取特解 x*=(1,0,0)；③导出组 x1=-2x2-x3，基础解系 η1=(-2,1,0), η2=(-1,0,1)；④通解 x=(1,0,0)+c1(-2,1,0)+c2(-1,0,1)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "864d4381",
+          "kind": "topic",
+          "name": "解的结构",
+          "path": "线性代数/第四章 线性方程组/解的结构",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "5ac940f1",
+              "kind": "point",
+              "name": "基础解系",
+              "path": "线性代数/第四章 线性方程组/解的结构/基础解系",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 3
+                }
+              },
+              "content": {
+                "concept": "基础解系是齐次线性方程组**解空间的一组基**。当齐次方程组有非零解时（即r < n），其所有解构成一个**n-r维的向量空间**，基础解系包含**n-r个线性无关的解向量**，且任意解都可表示为这些解向量的**线性组合**。基础解系的求法：通过Gauss消元化为阶梯形，确定自由未知量，令自由未知量分别取一组线性无关的值（如单位向量），解出其余变量，得到基础解系。",
+                "formulas": [
+                  "基础解系含 n-r 个解向量：ξ₁, ξ₂, …, ξₙ₋ᵣ",
+                  "通解：X = k₁ξ₁ + k₂ξ₂ + … + kₙ₋ᵣξₙ₋ᵣ (kᵢ为任意常数)",
+                  "基础解系向量个数 = n - r(A)",
+                  "基础解系含 n-r(A) 个向量"
+                ],
+                "derivation": "",
+                "examples": [
+                  "齐次方程组 x₁ + 2x₂ - x₃ = 0, 2x₁ + 4x₂ - 2x₃ = 0 的基础解系：取x₂=1, x₃=0得ξ₁=(-2,1,0)ᵀ；取x₂=0, x₃=1得ξ₂=(1,0,1)ᵀ。通解为X = k₁ξ₁ + k₂ξ₂。",
+                  "对方程组x1+x2+x3=0，取x2=1,x3=0得x1=-1；取x2=0,x3=1得x1=-1，基础解系为[-1,1,0]^T和[-1,0,1]^T。",
+                  "AX=0中r(A)=2, n=3，基础解系含1个向量，求出一个非零解即可。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "9d3c26eb",
+              "kind": "point",
+              "name": "通解的表示",
+              "path": "线性代数/第四章 线性方程组/解的结构/通解的表示",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "通解是线性方程组**所有解的表达式**。对于齐次方程组，通解为**基础解系的线性组合**：X = k₁ξ₁ + … + kₙ₋ᵣξₙ₋ᵣ。对于非齐次方程组，通解为**一个特解加上对应齐次方程组的通解**：X = X₀ + k₁ξ₁ + … + kₙ₋ᵣξₙ₋ᵣ。在Gauss消元法中，通解通过**自由未知量**表示，自由未知量可取任意常数。",
+                "formulas": [
+                  "齐次通解：X = k₁ξ₁ + k₂ξ₂ + … + kₙ₋ᵣξₙ₋ᵣ",
+                  "非齐次通解：X = X₀ + k₁ξ₁ + k₂ξ₂ + … + kₙ₋ᵣξₙ₋ᵣ",
+                  "齐次通解: X = c_1 ξ_1 + ... + c_{n-r} ξ_{n-r}",
+                  "非齐次通解: X = η* + c_1 ξ_1 + ... + c_{n-r} ξ_{n-r}",
+                  "非齐次通解：x = x* + 齐次通解",
+                  "齐次通解：x = c1ξ1 + c2ξ2 + ... + c_{n-r}ξ_{n-r}",
+                  "AX=0通解：X = k1ξ1 + ... + k_{n-r}ξ_{n-r}",
+                  "AX=b通解：X = η* + k1ξ1 + ... + k_{n-r}ξ_{n-r}"
+                ],
+                "derivation": "",
+                "examples": [
+                  "例2中，非齐次方程组的一般解为 X = (-4/3, 1, 0)ᵀ + x₂(0, 0, 1)ᵀ，其中x₂为自由未知量。",
+                  "见基础解系和非齐次方程组的例子。",
+                  "非齐次方程组 x1+x2=1, 2x1+2x2=2 的一个特解为 (1,0)^T，对应齐次通解为 c(-1,1)^T，故通解为 (1,0)^T + c(-1,1)^T。",
+                  "非齐次通解示例：X = (1,0,0) + k(1,-1,0)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "dfffc8cc",
+          "kind": "topic",
+          "name": "补充考点",
+          "path": "线性代数/第四章 线性方程组/补充考点",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": -1,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "8b719be0",
+              "kind": "point",
+              "name": "线性空间的定义",
+              "path": "线性代数/第四章 线性方程组/补充考点/8b719be0",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "线性空间是**数域F**上的非空集合V，定义了**加法**和**数乘**运算，满足**八条基本规律**：加法交换律、结合律、存在零元素、存在负元素；数乘结合律、数乘对加法分配律、数乘对数域加法分配律、1·α=α。实数域上为实线性空间，复数域上为复线性空间。",
+                "formulas": [
+                  "α+β=β+α",
+                  "(α+β)+γ=α+(β+γ)",
+                  "∃0∈V, α+0=α",
+                  "∀α, ∃β, α+β=0",
+                  "1·α=α",
+                  "k(lα)=(kl)α",
+                  "(k+l)α=kα+lα",
+                  "k(α+β)=kα+kβ",
+                  "0·α=0",
+                  "k·0=0",
+                  "(-1)α=-α",
+                  "kα=0 ⇒ k=0 或 α=0",
+                  "α-β=α+(-β)",
+                  "∀α,β∈W, α+β∈W",
+                  "∀k∈F, α∈W, kα∈W",
+                  "L(α1,...,αs)={k1α1+...+ksαs | ki∈F}"
+                ],
+                "derivation": "",
+                "examples": [
+                  "数域F上全体m×n矩阵关于矩阵加法和数乘构成线性空间，记为F^(m×n)。",
+                  "设A是m×n实矩阵，W={X∈R^n | AX=0}，则W是R^n的子空间。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "0c12fca9",
+              "kind": "point",
+              "name": "线性相关与线性无关",
+              "path": "线性代数/第四章 线性方程组/补充考点/0c12fca9",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 5,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 3
+                }
+              },
+              "content": {
+                "concept": "线性空间V中元素组α1,...,αs，若存在**不全为零**的数k1,...,ks使得k1α1+...+ksαs=0，则称线性相关，否则**线性无关**。线性无关组中任一向量不能由其余向量线性表出。",
+                "formulas": [
+                  "k1α1+...+ksαs=0，ki不全为零 ⇒ 线性相关",
+                  "k1α1+...+ksαs=0 ⇒ k1=...=ks=0 ⇒ 线性无关",
+                  "β = x1α1 + x2α2 + ... + xsαs 表示β可由向量组线性表示",
+                  "若β = kα，则α与β线性相关",
+                  "若 α,β,γ 线性相关，则存在不全为零的 k1,k2,k3 使 k1α+k2β+k3γ=0",
+                  "若 α,β,γ 线性无关，则 k1α+k2β+k3γ=0 只有零解"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二维平面中，向量α1=(2,1), α2=(3,3), α3=(1,2)，因为α2=α1+α3，所以{α1,α2,α3}线性相关。",
+                  "向量 α1=(2,1), α2=(3,3), α3=(1,2)，两两线性无关，但 α3=α1+α2，故整体线性相关。关键：二维空间中3个向量必线性相关。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "bec7702c",
+              "kind": "point",
+              "name": "基与维数",
+              "path": "线性代数/第四章 线性方程组/补充考点/bec7702c",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 2
+                }
+              },
+              "content": {
+                "concept": "若线性空间V中有n个**线性无关**的元素，且任意n+1个元素线性相关，则称V是n维线性空间，记为dim(V)=n，这n个线性无关元素称为一组**基**。基是极大线性无关组，空间中任意向量可由基唯一线性表出。",
+                "formulas": [
+                  "dim(V)=n",
+                  "V中任意向量α=x1ε1+...+xnεn"
+                ],
+                "derivation": "",
+                "examples": [
+                  "在R^n中，标准基ε1=(1,0,...,0)^T, ..., εn=(0,...,0,1)^T。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "fcf668af",
+              "kind": "point",
+              "name": "Euclid空间的定义",
+              "path": "线性代数/第四章 线性方程组/补充考点/fcf668af",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "实线性空间V上定义了**内积**运算，满足**对称性**、**线性性**、**正定性**，则称V为Euclid空间。内积记为(α,β)。标准内积为对应分量乘积之和。",
+                "formulas": [
+                  "(α,β)=(β,α)",
+                  "(α+β,γ)=(α,γ)+(β,γ)",
+                  "k(α,β)=(kα,β)",
+                  "(α,α)≥0，等号当且仅当α=0"
+                ],
+                "derivation": "",
+                "examples": [
+                  "在R^n中，(α,β)=a1b1+...+anbn是标准内积。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "c28c8008",
+              "kind": "point",
+              "name": "向量的长度与夹角",
+              "path": "线性代数/第四章 线性方程组/补充考点/c28c8008",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "向量α的长度（模）定义为||α||=√(α,α)。**单位向量**长度为1。非零向量夹角θ满足cosθ=(α,β)/(||α||·||β||)。**Cauchy不等式**保证夹角定义合理。",
+                "formulas": [
+                  "||α||=√(α,α)",
+                  "cosθ=(α,β)/(||α||·||β||)",
+                  "|(α,β)|≤||α||·||β||"
+                ],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "8c739b14",
+              "kind": "point",
+              "name": "正交与标准正交基",
+              "path": "线性代数/第四章 线性方程组/补充考点/8c739b14",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "若(α,β)=0，则称α与β**正交**。正交向量组**线性无关**。一组基若两两正交且均为单位向量，则称为**标准正交基**。标准正交基一定存在。",
+                "formulas": [
+                  "(α,β)=0 ⇒ α⊥β",
+                  "正交向量组线性无关",
+                  "(eᵢ, eⱼ) = 0 (i≠j)，(eᵢ, eᵢ) = 1",
+                  "xᵢ = (α, eᵢ) = αᵀeᵢ"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二维标准正交基{(3/2, 1/2), (-1/2, 3/2)}（注：原文有误，应为(√3/2, 1/2)和(-1/2, √3/2)），验证内积为0，长度均为1。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "945e2bb2",
+              "kind": "point",
+              "name": "施密特正交化",
+              "path": "线性代数/第四章 线性方程组/补充考点/945e2bb2",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "从线性无关向量组出发，通过**施密特正交化**构造等价的标准正交向量组。步骤：先正交化（β1=α1，β2=α2-(α2,q1)q1，...），再单位化（q_i=β_i/||β_i||）。",
+                "formulas": [
+                  "β1=α1",
+                  "βi=αi-Σ_{j=1}^{i-1}(αi,qj)qj",
+                  "qi=βi/||βi||",
+                  "β₁ = α₁",
+                  "β₂ = α₂ - (β₁,α₂)/(β₁,β₁) β₁",
+                  "β₃ = α₃ - (β₁,α₃)/(β₁,β₁) β₁ - (β₂,α₃)/(β₂,β₂) β₂",
+                  "eᵢ = βᵢ / |βᵢ|",
+                  "β₂ = α₂ - [e₁, α₂]e₁",
+                  "β₃ = α₃ - [e₁, α₃]e₁ - [e₂, α₃]e₂",
+                  "eᵣ = (αᵣ - Σᵢ₌₁ʳ⁻¹ [eᵢ, αᵣ]eᵢ) / ||αᵣ - Σᵢ₌₁ʳ⁻¹ [eᵢ, αᵣ]eᵢ||"
+                ],
+                "derivation": "",
+                "examples": [
+                  "将α1=(1,1,0,0)^T, α2=(1,0,1,0)^T, α3=(-1,0,0,1)^T, α4=(1,-1,-1,1)^T化为标准正交向量组。",
+                  "将α₁=(1,1), α₂=(1,0)正交化：β₁=(1,1)，β₂=(1,0) - (1,1)·(1,0)/(1,1)·(1,1) (1,1) = (1,0) - 1/2(1,1) = (1/2, -1/2)。单位化得e₁=(1/√2, 1/√2), e₂=(1/√2, -1/√2)。",
+                  "设α₁=(1,1,0)ᵀ, α₂=(1,0,1)ᵀ, α₃=(1,1,1)ᵀ，用施密特正交化求规范正交基。先令β₁=α₁, e₁=β₁/||β₁||=(1/√2,1/√2,0)ᵀ；β₂=α₂-[e₁,α₂]e₁=(1,0,1)ᵀ-(1/√2)(1/√2,1/√2,0)ᵀ=(1/2,-1/2,1)ᵀ，单位化得e₂；β₃=α₃-[e₁,α₃]e₁-[e₂,α₃]e₂，再单位化。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "010ee975",
+              "kind": "point",
+              "name": "线性函数的几何意义",
+              "path": "线性代数/第四章 线性方程组/补充考点/010ee975",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "线性函数的核心是**可加性**和**比例性**（齐次性）。可加性指和的函数等于函数的和，比例性指自变量缩放时函数也同等缩放。只有过原点的直线 f(x)=kx 才满足这两个性质，因此**线性函数必须过原点**。在多元情形下，线性函数推广为 n 元线性齐次函数，其几何图形是过原点的直线、平面或超平面。",
+                "formulas": [
+                  "f(x₁+x₂) = f(x₁) + f(x₂)",
+                  "f(kx) = kf(x)",
+                  "f(k₁x₁ + k₂x₂) = k₁f(x₁) + k₂f(x₂)",
+                  "Rⁿ = { (x₁,x₂,...,xₙ)ᵀ | xᵢ ∈ R }",
+                  "加法: (x₁,...,xₙ) + (y₁,...,yₙ) = (x₁+y₁,...,xₙ+yₙ)",
+                  "数乘: k(x₁,...,xₙ) = (kx₁,...,kxₙ)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "判断 f(x)=2x+3 是否为线性函数：f(kx)=2kx+3，kf(x)=2kx+3k，两者不相等，故不是线性函数。",
+                  "R² 中的向量 (1,2) 和 (3,4) 相加得 (4,6)，数乘 2 得 (2,4)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "f06488f8",
+              "kind": "point",
+              "name": "向量的基本概念与几何表示",
+              "path": "线性代数/第四章 线性方程组/补充考点/f06488f8",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量是既有大小又有方向的量，用有向线段表示。自由向量在保持大小和方向不变时可自由平移，不依赖于坐标系。向量可用有序数组表示，如二维 (x,y)、三维 (x,y,z)，n 维向量可推广。向量可分解为单位坐标向量的线性组合，如 (x,y,z)=xi+yj+zk，这是理解向量运算和矩阵运算的基础。**考试中需掌握向量的坐标表示及单位向量分解**。",
+                "formulas": [
+                  "v = (x, y, z)",
+                  "v = x i + y j + z k"
+                ],
+                "derivation": "",
+                "examples": [
+                  "将向量 (1,1,1) 分解为单位坐标向量： (1,1,1) = 1·i + 1·j + 1·k。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "6247892d",
+              "kind": "point",
+              "name": "向量的加法与几何意义",
+              "path": "线性代数/第四章 线性方程组/补充考点/6247892d",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量加法定义为对应分量相加，如 (a_x,a_y)+(b_x,b_y)=(a_x+b_x, a_y+b_y)。几何上满足三角形法则和平行四边形法则，多个向量相加满足多边形法则。**向量加法的本质是各坐标轴上投影的合成**，物理背景如位移合成。减法可视为加法的逆运算，将减向量反向后再相加。",
+                "formulas": [
+                  "a + b = (a_x + b_x, a_y + b_y)",
+                  "a - b = a + (-b)",
+                  "(a+b)+c = a+(b+c)",
+                  "k(a+b) = ka + kb",
+                  "a·(b+c) = a·b + a·c",
+                  "a×(b+c) = a×b + a×c",
+                  "Proj_u(a+b+c) = Proj_u(a) + Proj_u(b) + Proj_u(c)",
+                  "秩(A)=dim(Span(A))",
+                  "向量组等价 ⇔ Span(A)=Span(B)",
+                  "若 a,b∈V，则 a+b∈V",
+                  "若 a∈V，k为实数，则 ka∈V",
+                  "A x = x₁·Ae₁ + x₂·Ae₂ + ... + xₙ·Aeₙ",
+                  "A x = [列向量线性组合]",
+                  "A + B = [aᵢⱼ + bᵢⱼ]"
+                ],
+                "derivation": "",
+                "examples": [
+                  "已知 a=(1,2), b=(3,4)，则 a+b=(4,6)，几何上可用平行四边形法则表示。",
+                  "利用几何意义验证点积分配律：设 a 为 x 轴单位向量，b=(1,1)，c=(1,-1)，则 a·b=1，a·c=1，a·(b+c)=a·(2,0)=2，满足分配律。",
+                  "设a=(1,0), b=(0,1)，在x轴上的投影分别为1和0，和向量a+b=(1,1)在x轴上的投影为1，等于1+0。",
+                  "三维空间中，直线上的多个向量等价，秩为1；平面上的多个向量等价，秩为2。",
+                  "三维空间中，由两个线性无关向量张成的平面是过原点的二维子空间；不过原点的平面不是子空间。",
+                  "设A = [[1,2],[3,4]], x = (2,1)ᵀ，则Ax = 2·(1,3)ᵀ + 1·(2,4)ᵀ = (4,10)ᵀ。",
+                  "设A = [[1,2],[3,4]], B = [[5,6],[7,8]]，则A+B = [[6,8],[10,12]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "5a3a2514",
+              "kind": "point",
+              "name": "向量的内积",
+              "path": "线性代数/第四章 线性方程组/补充考点/5a3a2514",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量的内积（点积、数量积）定义为两向量长度之积乘以夹角余弦，或对应坐标分量乘积之和。**内积结果是一个标量**，其几何意义是一个向量在另一个向量上的投影的乘积。**内积为正表示方向相近，为负表示方向相反，为零表示垂直**。内积可用于计算向量长度和判断正交性。",
+                "formulas": [
+                  "a·b = |a||b|cosθ",
+                  "a·b = a_x b_x + a_y b_y + a_z b_z",
+                  "|a| = √(a·a) = √(a_x² + a_y² + a_z²)",
+                  "a×b = (a_y b_z - a_z b_y, a_z b_x - a_x b_z, a_x b_y - a_y b_x)",
+                  "|a×b| = |a||b|sinθ",
+                  "ab = (a·b) + (a×b) （二维）",
+                  "ab = (a·b) + (a×b) （三维）"
+                ],
+                "derivation": "",
+                "examples": [
+                  "已知向量 a=(1,2,3)，b=(4,5,6)，求 a·b。解：a·b = 1×4 + 2×5 + 3×6 = 4+10+18=32。",
+                  "已知 a=(1,0,0)，b=(0,1,0)，求 a×b。解：a×b = (0×0-0×1, 0×0-1×0, 1×1-0×0) = (0,0,1)。",
+                  "设a=(1,2), b=(3,4)，则a·b=11，a×b=1*4-2*3=-2，张量积ab包含这两部分。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "508b5f5a",
+              "kind": "point",
+              "name": "向量的除法",
+              "path": "线性代数/第四章 线性方程组/补充考点/508b5f5a",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量的**点积和叉积均无逆运算**，因此一般不存在向量的除法。但若同时已知点积和叉积的结果，可以联立方程组解出向量。具体地，已知a·b=c和a×b=d，对叉积等式两边左叉乘a，利用二重向量叉积公式化简，可解得b=(c·a - a×d)/(a·a)。此公式给出了在特定条件下的向量除法表达式。",
+                "formulas": [
+                  "b = (c·a - a×d) / (a·a)  其中c=a·b, d=a×b"
+                ],
+                "derivation": "",
+                "examples": [
+                  "已知a=(1,0,0)，a·b=2，a×b=(0,0,3)，求b。解：c=2, d=(0,0,3)，代入公式得b=(2*1 - (1,0,0)×(0,0,3))/(1) = (2,0,0) - (0,-3,0) = (2,3,0)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "af6ddf2c",
+              "kind": "point",
+              "name": "变向量的几何图形",
+              "path": "线性代数/第四章 线性方程组/补充考点/af6ddf2c",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "变向量是指分量中含有变量的向量，其几何图形由分量的变化范围决定。**二维变向量(x1,x2)表示整个平面**；固定一个分量如(a,x2)表示直线x1=a；若分量满足线性关系x2=ax1+b，则变向量(x1, ax1+b)表示直线x2=ax1+b。**三维变向量(x1,x2,x3)表示整个空间**；固定一个分量表示平面；固定两个分量表示直线；若分量间有线性关系如x3=ax1+bx2，则变向量表示一个**平面**，该平面由两个基向量(1,0,a)和(0,1,b)张成，即Span{(1,0,a),(0,1,b)}。",
+                "formulas": [
+                  "(x1, x2, ax1+bx2) = x1(1,0,a) + x2(0,1,b)",
+                  "(x1, x2, ax1+bx2+c) = x1(1,0,a) + x2(0,1,b) + (0,0,c)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "变向量(x1, x2, 2x1+3x2)表示平面，该平面由向量(1,0,2)和(0,1,3)张成，即所有形如x1(1,0,2)+x2(0,1,3)的向量集合。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "bcd35965",
+              "kind": "point",
+              "name": "向量与数、几何的关系",
+              "path": "线性代数/第四章 线性方程组/补充考点/bcd35965",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量（矢量）是既有大小又有方向的量，数学界称向量，物理界称矢量。**复数可视为二维向量**，但复数域有乘法而二维向量空间没有，二者逻辑不同。向量空间是n维向量的集合，定义了加法和数乘，但**没有除法**。向量的概念源于物理学，后经复数几何表示和格拉斯曼的n维向量概念，发展为线性代数的基础。向量与几何紧密相连，使点可以运算，形成向量几何。",
+                "formulas": [],
+                "derivation": "",
+                "examples": [],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "b6668964",
+              "kind": "point",
+              "name": "向量张成的空间",
+              "path": "线性代数/第四章 线性方程组/补充考点/b6668964",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量组 {α1,...,αn} 的**张成空间**定义为所有线性组合的集合 Span{α1,...,αn} = {x1α1+...+xnαn | xi∈R}。该空间是**无穷大**的，包含无穷多向量。张成空间是向量空间，且是包含该向量组的最小向量空间。",
+                "formulas": [
+                  "Span{α1,...,αn} = {Σ xiαi | xi∈R}"
+                ],
+                "derivation": "",
+                "examples": [
+                  "两个不共线的二维向量 α1, α2 张成整个平面 R²。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "6aeac5bb",
+              "kind": "point",
+              "name": "基、维数与坐标的几何意义",
+              "path": "线性代数/第四章 线性方程组/补充考点/6aeac5bb",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "向量空间V的**基**是满足**线性无关**且能**线性表示**V中所有向量的有序向量组。基的个数称为**维数**。基的几何意义是**坐标系**，基向量对应坐标轴。向量在基下的**坐标**是唯一的线性组合系数。基是极大无关组，缺一不可，每个基向量都不能被其余基向量表示。",
+                "formulas": [
+                  "若 {α1,...,αn} 是基，则任意 α∈V 可唯一表示为 α=x1α1+...+xnαn",
+                  "坐标 (x1,...,xn) 是 α 在基 {α1,...,αn} 下的坐标",
+                  "a = x₁α₁ + x₂α₂ + ... + xₙαₙ",
+                  "坐标向量为 (x₁, x₂, ..., xₙ)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "R²中，标准基 {e1=(1,0), e2=(0,1)}，向量 (3,2) 的坐标为 (3,2)。",
+                  "二维空间中，向量V在基{α, β}下的坐标为(1,1)，表示V = 1·α + 1·β；在三维空间基{α, β, γ}下，V的坐标可能为(1,1,0)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "836d4247",
+              "kind": "point",
+              "name": "向量组的基与向量空间的基",
+              "path": "线性代数/第四章 线性方程组/补充考点/836d4247",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "**向量空间的基**是一组**线性无关**且能**张成**整个空间的向量组。平面可看作由两个线性无关向量张成的二维空间，三维空间可由三个线性无关向量张成。基中向量个数即为**维数**，维数是空间的**本质特征**，不依赖于基的选取。标准基由**单位坐标向量**组成，如三维空间的标准基为{(1,0,0),(0,1,0),(0,0,1)}。基的选取不唯一，但基向量个数固定。",
+                "formulas": [
+                  "S = Span{α₁, α₂, ..., αₙ}",
+                  "dim(S) = n（基向量个数）"
+                ],
+                "derivation": "",
+                "examples": [
+                  "三维空间R³中，标准单位向量e₁=(1,0,0), e₂=(0,1,0), e₃=(0,0,1)线性无关且张成R³，故构成R³的一个基，称为标准基。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "ef7f6cc0",
+              "kind": "point",
+              "name": "仿射坐标系与直角坐标系",
+              "path": "线性代数/第四章 线性方程组/补充考点/ef7f6cc0",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "**仿射坐标系**由原点O和三个不共面向量ε₁, ε₂, ε₃建立，记为{O; ε₁, ε₂, ε₃}。空间中任意向量a可唯一表示为a = a₁ε₁ + a₂ε₂ + a₃ε₃，其中(a₁, a₂, a₃)为向量a的坐标。仿射坐标系按手征性分为**左手系**和**右手系**。若坐标向量两两垂直且为单位向量，则称为**直角坐标系**，常用右手直角坐标系。",
+                "formulas": [
+                  "a = a₁ε₁ + a₂ε₂ + a₃ε₃",
+                  "直角坐标系：i, j, k 两两垂直且 |i|=|j|=|k|=1"
+                ],
+                "derivation": "",
+                "examples": [
+                  "平面直角坐标系中，i=(1,0), j=(0,1)构成标准正交基，向量(7,7)可表示为7i+7j。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a79360c2",
+      "kind": "chapter",
+      "name": "第五章 特征值与特征向量",
+      "path": "线性代数/第五章 特征值与特征向量",
+      "structure": {
+        "source": "",
+        "chapter_no": ""
+      },
+      "outline": {
+        "in_syllabus": true,
+        "level": "",
+        "syllabus_source": ""
+      },
+      "exam": {
+        "frequency": 0,
+        "years": [],
+        "types": [],
+        "scores": [],
+        "notes": ""
+      },
+      "content": {
+        "concept": "",
+        "formulas": [],
+        "derivation": "",
+        "examples": []
+      },
+      "methods": [],
+      "personal": {
+        "mastery": 100,
+        "error_count": 0,
+        "error_types": {},
+        "notes": ""
+      },
+      "children": [
+        {
+          "id": "88482861",
+          "kind": "topic",
+          "name": "特征值与特征向量",
+          "path": "线性代数/第五章 特征值与特征向量/特征值与特征向量",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "2c4d9a08",
+              "kind": "point",
+              "name": "特征值与特征向量的定义",
+              "path": "线性代数/第五章 特征值与特征向量/特征值与特征向量/特征值与特征向量的定义",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "设 A 是 n 阶方阵，如果存在数 λ 和非零向量 ξ，使得 Aξ = λξ，则称 λ 为 A 的一个特征值，ξ 为 A 的属于特征值 λ 的特征向量。**特征向量必须是非零向量**，特征值可以是复数。本章在复数域上讨论。",
+                "formulas": [
+                  "Aξ = λξ，ξ ≠ 0",
+                  "实对称矩阵的特征值λ满足λ̄=λ，即λ为实数",
+                  "若λ₁≠λ₂，则对应的特征向量X₁与X₂正交，即X₁ᵀX₂=0",
+                  "若A为实对称矩阵，则A的特征值全为实数",
+                  "Ax = λx, x≠0"
+                ],
+                "derivation": "",
+                "examples": [
+                  "判断向量是否为特征向量：若 A = [[2,0],[0,3]]，ξ = (1,0)^T，则 Aξ = (2,0)^T = 2ξ，故 ξ 是特征值 2 的特征向量。",
+                  "A=[[2,0],[0,3]]，特征值2和3，对应特征向量(1,0)和(0,1)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "82ead48f",
+              "kind": "point",
+              "name": "特征值与特征向量的计算",
+              "path": "线性代数/第五章 特征值与特征向量/特征值与特征向量/特征值与特征向量的计算",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 10,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算",
+                  "解答",
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 4
+                }
+              },
+              "content": {
+                "concept": "求特征值和特征向量的步骤：1. 计算特征多项式 |λE - A|，令其为零，求出所有特征值；2. 对每个特征值 λ_i，解齐次线性方程组 (λ_i E - A)X = 0，其**非零解**即为属于 λ_i 的特征向量。全部特征向量为基础解系的非零线性组合。",
+                "formulas": [
+                  "(λ_i E - A)X = 0",
+                  "X = k1η1 + k2η2 + ... + k_{n-r}η_{n-r}，k_i 不全为零",
+                  "f(λ) = |λE - A|",
+                  "|λE - A| = 0",
+                  "(λᵢE - A)X = 0",
+                  "|λI - A| = 0",
+                  "λ₁+λ₂+...+λₙ = tr(A) = a₁₁+a₂₂+...+aₙₙ",
+                  "λ₁λ₂...λₙ = |A|",
+                  "Ax = λx",
+                  "(λI - A)x = 0",
+                  "|λE-A|=0",
+                  "Σλ_i = tr(A)",
+                  "Πλ_i = |A|"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设 A = [[1,2],[2,1]]，特征多项式 |λE-A| = (λ-1)^2 - 4 = (λ-3)(λ+1)，特征值 λ1=3, λ2=-1。对 λ1=3，解 (3E-A)X=0 得基础解系 (1,1)^T，故特征向量为 k(1,1)^T (k≠0)。",
+                  "例：A = [[1,-2,2],[-2,-2,4],[2,4,-2]]，求特征值与特征向量。解：特征多项式|λE-A|=(λ-2)²(λ+7)，特征值为λ=-7,2（二重）。对λ=-7，解(-7E-A)X=0得基础解系η₁=(-1/2,1,1)ᵀ；对λ=2，解(2E-A)X=0得基础解系ξ₁=(-2,1,0)ᵀ，ξ₂=(2,0,1)ᵀ。",
+                  "设矩阵 A = [[2, 1], [1, 2]]，求特征值与特征向量。解：特征方程 |λI - A| = |λ-2, -1; -1, λ-2| = (λ-2)² - 1 = 0，得 λ₁=3, λ₂=1。对 λ=3，解 (3I-A)x=0 得 x₁=x₂，特征向量为 k(1,1)ᵀ；对 λ=1，解 (I-A)x=0 得 x₁=-x₂，特征向量为 k(1,-1)ᵀ。",
+                  "设A = [[2,1],[1,2]]，求特征值与特征向量。解：|λI-A|=(λ-2)²-1=0，得λ₁=3，λ₂=1。对λ=3，解(3I-A)x=0得x=(1,1)ᵀ；对λ=1，解(I-A)x=0得x=(1,-1)ᵀ。",
+                  "求A=[[1,2],[2,1]]的特征值，解|λE-A|=(λ-1)^2-4=0得λ=3,-1。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "1064c949",
+          "kind": "topic",
+          "name": "相似矩阵与对角化",
+          "path": "线性代数/第五章 特征值与特征向量/相似矩阵与对角化",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "4020afc0",
+              "kind": "point",
+              "name": "相似矩阵的定义与性质",
+              "path": "线性代数/第五章 特征值与特征向量/相似矩阵与对角化/相似矩阵的定义与性质",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "解答",
+                  "填空",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 2
+                }
+              },
+              "content": {
+                "concept": "设 A, B 为 n 阶矩阵，若存在可逆矩阵 P，使得 P^{-1}AP = B，则称 A 与 B 相似，记为 A ∼ B。相似关系具有反身性、对称性、传递性。**相似矩阵有相同的行列式、秩、特征多项式、特征值、迹**。若 A ∼ B，则 A^k ∼ B^k，f(A) ∼ f(B)（f 为多项式）。但特征多项式相同不一定相似。",
+                "formulas": [
+                  "P^{-1}AP = B",
+                  "A ∼ B ⇒ |A| = |B|, r(A) = r(B), tr(A) = tr(B)",
+                  "A ∼ B ⇒ f_A(λ) = f_B(λ)",
+                  "B = P⁻¹AP",
+                  "|A| = |B|",
+                  "tr(A) = tr(B)",
+                  "f(A) ∼ f(B)",
+                  "B = P^{-1}AP",
+                  "相似矩阵特征多项式相同"
+                ],
+                "derivation": "",
+                "examples": [
+                  "若 A ∼ diag(1,2)，则 |A| = 2，tr(A) = 3，特征值为 1,2。",
+                  "例：若A∼diag(1,2)，求A的特征值。解：相似矩阵有相同特征值，故A的特征值为1,2。",
+                  "A与对角阵相似时，对角元为特征值。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "6939bf61",
+              "kind": "point",
+              "name": "矩阵可对角化的条件",
+              "path": "线性代数/第五章 特征值与特征向量/相似矩阵与对角化/矩阵可对角化的条件",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 2,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "n 阶矩阵 A 可对角化（即与对角矩阵相似）的充要条件是 A 有 n 个线性无关的特征向量。**若 A 有 n 个互不相同的特征值，则 A 一定可对角化**。对于重根，每个特征值的几何重数（特征子空间维数）必须等于其代数重数（重根数）。判断步骤：求特征值；若全为单根，则可对角化；若有重根，计算每个重根的几何重数，若都等于重数，则可对角化。",
+                "formulas": [
+                  "A 可对角化 ⇔ A 有 n 个线性无关的特征向量",
+                  "若 λ1, λ2, ..., λn 互异，则 A 可对角化",
+                  "几何重数 = 代数重数（对每个特征值）",
+                  "A可对角化 ⇔ A有n个线性无关的特征向量",
+                  "若λ是k重根，则需dim(ker(λE-A))=k",
+                  "A可对角化 ⇔ A有n个线性无关特征向量",
+                  "A有n个互异特征值 ⇒ A可对角化",
+                  "几何重数 = 代数重数（每个特征值）",
+                  "P⁻¹AP = diag(λ₁, λ₂, ..., λₙ)",
+                  "r(λE-A) = n - 几何重数",
+                  "A可对角化 ⇔ 存在n个线性无关特征向量",
+                  "每个特征值：代数重数 = 几何重数"
+                ],
+                "derivation": "",
+                "examples": [
+                  "A = [[2,0,0],[1,1,0],[1,1,1]]，特征值为 2,1,1。对 λ=1，解 (E-A)X=0 得基础解系仅一个向量，几何重数为 1，代数重数为 2，故不可对角化。",
+                  "例：判断矩阵A是否可对角化。A的特征值为λ₁=1，λ₂=λ₃=3（二重根）。计算r(3E-A)=2，则几何重数=3-2=1<2，故A不能对角化。",
+                  "例：判断A=[[2,0,0],[1,1,0],[1,1,1]]是否可对角化。解：特征值为2,1（二重）。对λ=1，解(E-A)X=0得基础解系仅一个向量，几何重数为1，小于代数重数2，故不可对角化。",
+                  "例：判断矩阵A是否可对角化。若A的特征值为λ₁=1, λ₂=λ₃=3（二重根），计算r(E-A)=2，则几何重数=3-2=1<2，故A不能对角化。",
+                  "判断A=[[1,1],[0,1]]，特征值1重数2，但几何重数1，不可对角化。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "78b1c589",
+              "kind": "point",
+              "name": "实对称矩阵的对角化",
+              "path": "线性代数/第五章 特征值与特征向量/相似矩阵与对角化/实对称矩阵的对角化",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "实对称矩阵具有特殊性质：**实对称矩阵的特征值均为实数**；属于不同特征值的特征向量正交；实对称矩阵必可对角化，且存在正交矩阵 Q，使得 Q^T A Q 为对角矩阵。正交对角化步骤：求特征值和特征向量；对同一特征值的特征向量进行施密特正交化；将所有单位化后组成正交矩阵 Q。",
+                "formulas": [
+                  "A^T = A ⇒ A 的特征值为实数",
+                  "存在正交矩阵 Q，使 Q^T A Q = diag(λ1, ..., λn)",
+                  "不同特征值的特征向量正交",
+                  "UᵀAU = diag(λ₁, λ₂, ..., λₙ)，其中U为正交矩阵",
+                  "实对称矩阵的特征值为实数",
+                  "存在正交矩阵Q，使QᵀAQ = diag(λ₁,…,λₙ)",
+                  "U⁻¹AU = diag(λ₁, λ₂, ..., λₙ)",
+                  "施密特正交化：β₃ = η₃ - (η₃,q₁)q₁ - (η₃,q₂)q₂"
+                ],
+                "derivation": "",
+                "examples": [
+                  "A = [[0,1],[1,0]]，特征值为 1,-1，对应特征向量 (1,1)^T 和 (1,-1)^T，正交，单位化后 Q = [[1/√2, 1/√2],[1/√2, -1/√2]]，Q^T A Q = diag(1,-1)。",
+                  "例：设A为3阶实对称矩阵，特征值为-1,2,5，分别求得特征向量η₁=(-2,2,1)ᵀ，η₂=(2,1,2)ᵀ，η₃=(1,2,-2)ᵀ，标准化后构成正交矩阵U，则UᵀAU=diag(-1,2,5)。",
+                  "例：设A = [[1,-2,0],[-2,2,-2],[0,-2,3]]，求正交矩阵U使U⁻¹AU为对角形。解：特征值为-1,2,5；分别求特征向量并标准化，得U = [[-2/3,2/3,1/3],[2/3,1/3,2/3],[1/3,2/3,-2/3]]，U⁻¹AU = diag(-1,2,5)。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "03c2d099",
+          "kind": "topic",
+          "name": "补充考点",
+          "path": "线性代数/第五章 特征值与特征向量/补充考点",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": -1,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "63336147",
+              "kind": "point",
+              "name": "利用相似对角化求矩阵的高次幂",
+              "path": "线性代数/第五章 特征值与特征向量/补充考点/63336147",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "若矩阵A可对角化，即存在可逆矩阵U使得U⁻¹AU=diag(λ₁,...,λₙ)，则A=U diag(λ₁,...,λₙ) U⁻¹。**A的k次幂可表示为Aᵏ=U diag(λ₁ᵏ,...,λₙᵏ) U⁻¹**，其中对角矩阵的幂只需将每个对角元素取幂。该方法常用于计算矩阵的高次幂，避免直接进行矩阵乘法。",
+                "formulas": [
+                  "Aᵏ = U diag(λ₁ᵏ, λ₂ᵏ, ..., λₙᵏ) U⁻¹",
+                  "Aᵏ = PΛᵏP⁻¹",
+                  "Λᵏ = diag(λ₁ᵏ, λ₂ᵏ, ..., λₙᵏ)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "例：设A可对角化，U⁻¹AU=diag(10,1,1)，则A¹⁰=U diag(10¹⁰,1,1) U⁻¹，计算U和U⁻¹后即可得A¹⁰。",
+                  "例：设A = [[-1,2,2],[2,-1,-2],[2,-2,-1]]，求A¹⁰。先求特征值10,1,1，得P和Λ，则A¹⁰ = P diag(10¹⁰,1,1) P⁻¹。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "8ee494e9",
+              "kind": "point",
+              "name": "施密特标准正交化在实对称矩阵中的应用",
+              "path": "线性代数/第五章 特征值与特征向量/补充考点/8ee494e9",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "当实对称矩阵的某个特征值有重根时，其对应的特征子空间维数大于1，需对基础解系进行**施密特标准正交化**，得到该特征子空间的一组标准正交基。由于不同特征值的特征向量自动正交，只需对同一特征值的特征向量进行正交化。最终将所有特征向量标准化，即可得到正交矩阵U。",
+                "formulas": [
+                  "β₃ = η₃ - (η₃, q₁)q₁ - (η₃, q₂)q₂",
+                  "qᵢ = βᵢ / ||βᵢ||"
+                ],
+                "derivation": "",
+                "examples": [
+                  "例：特征值1对应的两个特征向量η₂=(-2,1,0)ᵀ，η₃=(2,0,1)ᵀ，先正交化：β₃=η₃-(η₃,q₂)q₂，再标准化得q₂,q₃。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "ff8b148b",
+              "kind": "point",
+              "name": "线性变换的定义与性质",
+              "path": "线性代数/第五章 特征值与特征向量/补充考点/ff8b148b",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "线性空间V上的变换T，若满足**可加性**T(α+β)=T(α)+T(β)和**齐次性**T(kα)=kT(α)，则称T为**线性变换**。线性变换保持线性组合，将线性相关组映射为线性相关组。值域和核都是子空间。",
+                "formulas": [
+                  "T(α+β)=T(α)+T(β)",
+                  "T(kα)=kT(α)",
+                  "T(k1α1+...+ksαs)=k1T(α1)+...+ksT(αs)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "数乘变换T(α)=kα是线性变换；零变换和恒等变换是特殊线性变换。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "b0fa48d0",
+              "kind": "point",
+              "name": "特征多项式和特征方程",
+              "path": "线性代数/第五章 特征值与特征向量/补充考点/b0fa48d0",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "矩阵 A 的特征多项式定义为 f(λ) = |λE - A|，它是 λ 的 n 次多项式，首项系数为 1。特征方程是 f(λ) = 0，其根即为 A 的特征值。**在复数范围内，n 阶矩阵必有 n 个特征值（计重数）**。",
+                "formulas": [
+                  "f(λ) = |λE - A|",
+                  "特征方程：|λE - A| = 0"
+                ],
+                "derivation": "",
+                "examples": [
+                  "求 A = [[1,2],[3,4]] 的特征多项式：|λE - A| = |λ-1, -2; -3, λ-4| = (λ-1)(λ-4) - 6 = λ^2 - 5λ - 2。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "ad2a275d",
+              "kind": "point",
+              "name": "特征值的性质",
+              "path": "线性代数/第五章 特征值与特征向量/补充考点/ad2a275d",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 3,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "特征值具有重要性质：1. 矩阵的行列式等于所有特征值的乘积；2. 矩阵的迹（主对角线元素之和）等于所有特征值之和；3. 矩阵可逆当且仅当其所有特征值均不为零；4. 若 λ 是 A 的特征值，则 λ^k 是 A^k 的特征值，f(λ) 是 f(A) 的特征值（f 为多项式）；5. 若 A 可逆，则 1/λ 是 A^{-1} 的特征值。**这些性质常用于求特征值相关的表达式**。",
+                "formulas": [
+                  "|A| = λ1 λ2 ... λn",
+                  "tr(A) = λ1 + λ2 + ... + λn",
+                  "A 可逆 ⇔ λi ≠ 0 (i=1,...,n)",
+                  "若 Aξ = λξ，则 A^k ξ = λ^k ξ，f(A)ξ = f(λ)ξ",
+                  "若 A 可逆，则 A^{-1}ξ = (1/λ)ξ",
+                  "λ₁λ₂…λₙ = |A|",
+                  "λ₁+λ₂+…+λₙ = tr(A)",
+                  "若A可逆，则A⁻¹的特征值为1/λᵢ",
+                  "若f(x)为多项式，则f(A)的特征值为f(λᵢ)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "三阶矩阵 A 的特征值为 1,2,-1，求 |A| 和 tr(A)。|A| = 1*2*(-1) = -2，tr(A) = 1+2+(-1) = 2。",
+                  "例：三阶矩阵A的特征值为2,1,-1，求|A|和tr(A)。解：|A|=2×1×(-1)=-2，tr(A)=2+1+(-1)=2。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "269e54ec",
+              "kind": "point",
+              "name": "线性映射与线性变换的几何意义",
+              "path": "线性代数/第五章 特征值与特征向量/补充考点/269e54ec",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 0,
+                "years": [],
+                "types": [],
+                "scores": [],
+                "notes": ""
+              },
+              "content": {
+                "concept": "线性映射 T 满足可加性 T(α+β)=T(α)+T(β) 和比例性 T(kα)=kT(α)，其几何意义是**把向量映射为向量，把线段映射为线段，把平行四边形映射为平行四边形**。线性变换是定义在同一空间上的线性映射，保持原点不变，直线变为直线，平行线保持平行。在二维平面中，一个圆经线性变换可变为椭圆或线段。考试中需理解线性映射的几何直观，并能判断给定变换是否为线性变换，掌握其基本性质。",
+                "formulas": [
+                  "det(A) 表示线性变换A对体积的缩放因子"
+                ],
+                "derivation": "",
+                "examples": [
+                  "二阶行列式表示面积缩放，若det(A)=2，则变换后面积变为原来的2倍。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768bd327",
+      "kind": "chapter",
+      "name": "第六章 二次型",
+      "path": "线性代数/第六章 二次型",
+      "structure": {
+        "source": "",
+        "chapter_no": ""
+      },
+      "outline": {
+        "in_syllabus": true,
+        "level": "",
+        "syllabus_source": ""
+      },
+      "exam": {
+        "frequency": 0,
+        "years": [],
+        "types": [],
+        "scores": [],
+        "notes": ""
+      },
+      "content": {
+        "concept": "",
+        "formulas": [],
+        "derivation": "",
+        "examples": []
+      },
+      "methods": [],
+      "personal": {
+        "mastery": 100,
+        "error_count": 0,
+        "error_types": {},
+        "notes": ""
+      },
+      "children": [
+        {
+          "id": "0b882641",
+          "kind": "topic",
+          "name": "二次型的概念",
+          "path": "线性代数/第六章 二次型/二次型的概念",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "6296d4ca",
+              "kind": "point",
+              "name": "二次型的定义与矩阵表示",
+              "path": "线性代数/第六章 二次型/二次型的概念/二次型的定义与矩阵表示",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "二次型是n个变量的二次齐次多项式，可表示为f(x)=x^T A x，其中A为实对称矩阵，称为二次型的矩阵。**矩阵表示唯一**，A的秩称为二次型的秩。",
+                "formulas": [
+                  "f(x1,...,xn) = Σ_{i,j} a_{ij} x_i x_j = x^T A x，A对称"
+                ],
+                "derivation": "",
+                "examples": [
+                  "f(x,y)=x^2+4xy+y^2，矩阵A=[[1,2],[2,1]]。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "56e085d7",
+          "kind": "topic",
+          "name": "二次型的化简",
+          "path": "线性代数/第六章 二次型/二次型的化简",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "bcd41f7f",
+              "kind": "point",
+              "name": "配方法化二次型为标准形",
+              "path": "线性代数/第六章 二次型/二次型的化简/配方法化二次型为标准形",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "配方法通过变量替换将二次型化为标准形（只含平方项）。**步骤**：先配平方，再令新变量。所得标准形中平方项系数即为特征值（若用正交变换）或任意（配方法）。配方法不唯一，但正惯性指数唯一。",
+                "formulas": [
+                  "f = d1 y1^2 + d2 y2^2 + ... + dn yn^2"
+                ],
+                "derivation": "",
+                "examples": [
+                  "f=x^2+4xy+y^2，配方法得f=(x+2y)^2-3y^2，令u=x+2y, v=y，得u^2-3v^2。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            },
+            {
+              "id": "72e6a30f",
+              "kind": "point",
+              "name": "正交变换化二次型为标准形",
+              "path": "线性代数/第六章 二次型/二次型的化简/正交变换化二次型为标准形",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 1,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "Euclid空间V上的线性变换T，若保持**内积不变**，即(T(α),T(β))=(α,β)，则称T为**正交变换**。正交变换保持向量长度和夹角。在标准正交基下的矩阵是**正交矩阵**。",
+                "formulas": [
+                  "(T(α),T(β))=(α,β)",
+                  "||T(α)||=||α||",
+                  "T在标准正交基下的矩阵Q满足Q^T Q=E",
+                  "x=Qy, Q^T Q=E, Q^T A Q = diag(λ1,...,λn)",
+                  "(σ(a), σ(b)) = (a, b)",
+                  "|σ(a)| = |a|"
+                ],
+                "derivation": "",
+                "examples": [
+                  "设Q是正交矩阵，定义T(X)=QX，则T是R^n的正交变换。",
+                  "将f=x^2+4xy+y^2化为标准形，特征值3和-1，得3u^2-v^2。",
+                  "二维平面上的旋转变换是正交变换，例如旋转90度：σ(x,y)=(-y,x)，保持向量长度不变。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "a6543f45",
+          "kind": "topic",
+          "name": "正定二次型",
+          "path": "线性代数/第六章 二次型/正定二次型",
+          "structure": {
+            "source": "",
+            "chapter_no": ""
+          },
+          "outline": {
+            "in_syllabus": true,
+            "level": "",
+            "syllabus_source": ""
+          },
+          "exam": {
+            "frequency": 0,
+            "years": [],
+            "types": [],
+            "scores": [],
+            "notes": ""
+          },
+          "content": {
+            "concept": "",
+            "formulas": [],
+            "derivation": "",
+            "examples": []
+          },
+          "methods": [],
+          "personal": {
+            "mastery": 100,
+            "error_count": 0,
+            "error_types": {},
+            "notes": ""
+          },
+          "children": [
+            {
+              "id": "d7f6c208",
+              "kind": "point",
+              "name": "正定二次型的判定",
+              "path": "线性代数/第六章 二次型/正定二次型/正定二次型的判定",
+              "structure": {
+                "source": "",
+                "chapter_no": ""
+              },
+              "outline": {
+                "in_syllabus": true,
+                "level": "掌握",
+                "syllabus_source": ""
+              },
+              "exam": {
+                "frequency": 2,
+                "years": [
+                  "模拟"
+                ],
+                "types": [
+                  "填空",
+                  "计算"
+                ],
+                "scores": [],
+                "notes": "",
+                "school_sources": {
+                  "南航": 1
+                }
+              },
+              "content": {
+                "concept": "二次型正定（A正定）的充要条件：**所有特征值大于0**；**各阶顺序主子式大于0**；**存在可逆矩阵P使A=P^T P**；**规范形为Σ y_i^2**。正定矩阵必为对称矩阵。",
+                "formulas": [
+                  "A正定 ⇔ λ_i > 0 (所有i)",
+                  "A正定 ⇔ 各阶顺序主子式 > 0",
+                  "A正定 ⇔ A = P^T P (P可逆)"
+                ],
+                "derivation": "",
+                "examples": [
+                  "判断A=[[2,1],[1,2]]，特征值3和1均正，正定。"
+                ],
+                "source_school": "南航",
+                "conflicts": []
+              },
+              "methods": [],
+              "personal": {
+                "mastery": 100,
+                "error_count": 0,
+                "error_types": {},
+                "notes": ""
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9052f56",
+      "kind": "topic",
+      "name": "未分类",
+      "path": "线性代数/未分类",
+      "structure": {
+        "source": "",
+        "chapter_no": ""
+      },
+      "outline": {
+        "in_syllabus": true,
+        "level": "",
+        "syllabus_source": ""
+      },
+      "exam": {
+        "frequency": 0,
+        "years": [],
+        "types": [],
+        "scores": [],
+        "notes": ""
+      },
+      "content": {
+        "concept": "",
+        "formulas": [],
+        "derivation": "",
+        "examples": []
+      },
+      "methods": [],
+      "personal": {
+        "mastery": 100,
+        "error_count": 0,
+        "error_types": {},
+        "notes": ""
+      },
+      "children": []
+    }
+  ],
+  "_meta": {
+    "version": 1,
+    "updated_at": "2026-08-25 00:35:06",
+    "history": [
+      "2026-08-25 00:35:06"
+    ]
+  }
+}
